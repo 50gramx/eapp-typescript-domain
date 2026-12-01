@@ -14,13 +14,13 @@ export function createEpnEpnPeersClient(transport: Transport) {
   return {
   /** EAMV7109DiscoverService.EAMC7105 (unary) */
     EAMC7105: async (request: MessageInitShape<typeof EAMV7108Schema>, opts?: CallOptions): Promise<EAMV7109> =>
-      fromBinary(EAMV7109Schema, await transport.unary(ORG, APP, "EAMC7105", toBinary(EAMV7108Schema, create(EAMV7108Schema, request)), opts)),
+      fromBinary(EAMV7109Schema, await transport.unary(ORG, APP, "EAMV7109DiscoverService/EAMC7105", toBinary(EAMV7108Schema, create(EAMV7108Schema, request)), opts)),
   /** EAMV7111DiscoverService.EAMC7106 (unary) */
     EAMC7106: async (request: MessageInitShape<typeof EAMV7110Schema>, opts?: CallOptions): Promise<EAMV7111> =>
-      fromBinary(EAMV7111Schema, await transport.unary(ORG, APP, "EAMC7106", toBinary(EAMV7110Schema, create(EAMV7110Schema, request)), opts)),
+      fromBinary(EAMV7111Schema, await transport.unary(ORG, APP, "EAMV7111DiscoverService/EAMC7106", toBinary(EAMV7110Schema, create(EAMV7110Schema, request)), opts)),
   /** EAMV7113DiscoverService.EAMC7107 (unary) */
     EAMC7107: async (request: MessageInitShape<typeof EAMV7112Schema>, opts?: CallOptions): Promise<EAMV7113> =>
-      fromBinary(EAMV7113Schema, await transport.unary(ORG, APP, "EAMC7107", toBinary(EAMV7112Schema, create(EAMV7112Schema, request)), opts)),
+      fromBinary(EAMV7113Schema, await transport.unary(ORG, APP, "EAMV7113DiscoverService/EAMC7107", toBinary(EAMV7112Schema, create(EAMV7112Schema, request)), opts)),
   };
 }
 

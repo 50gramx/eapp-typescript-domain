@@ -14,10 +14,10 @@ export function createEpnEpnMyGramsClient(transport: Transport) {
   return {
   /** EAMV17002DiscoverService.EAMC17001 (unary) */
     EAMC17001: async (request: MessageInitShape<typeof EAMV17001Schema>, opts?: CallOptions): Promise<EAMV17002> =>
-      fromBinary(EAMV17002Schema, await transport.unary(ORG, APP, "EAMC17001", toBinary(EAMV17001Schema, create(EAMV17001Schema, request)), opts)),
+      fromBinary(EAMV17002Schema, await transport.unary(ORG, APP, "EAMV17002DiscoverService/EAMC17001", toBinary(EAMV17001Schema, create(EAMV17001Schema, request)), opts)),
   /** EAMV17004DiscoverService.EAMC17002 (unary) */
     EAMC17002: async (request: MessageInitShape<typeof EAMV17003Schema>, opts?: CallOptions): Promise<EAMV17004> =>
-      fromBinary(EAMV17004Schema, await transport.unary(ORG, APP, "EAMC17002", toBinary(EAMV17003Schema, create(EAMV17003Schema, request)), opts)),
+      fromBinary(EAMV17004Schema, await transport.unary(ORG, APP, "EAMV17004DiscoverService/EAMC17002", toBinary(EAMV17003Schema, create(EAMV17003Schema, request)), opts)),
   };
 }
 

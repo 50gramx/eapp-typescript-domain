@@ -14,13 +14,13 @@ export function createEthosMeshDemoClient(transport: Transport) {
   return {
   /** EAMV8001DiscoverService.EAMC8001 (unary) */
     EAMC8001: async (request: MessageInitShape<typeof EAMV8002Schema>, opts?: CallOptions): Promise<EAMV8001> =>
-      fromBinary(EAMV8001Schema, await transport.unary(ORG, APP, "EAMC8001", toBinary(EAMV8002Schema, create(EAMV8002Schema, request)), opts)),
+      fromBinary(EAMV8001Schema, await transport.unary(ORG, APP, "EAMV8001DiscoverService/EAMC8001", toBinary(EAMV8002Schema, create(EAMV8002Schema, request)), opts)),
   /** EAMV8001DiscoverService.EAMC8003 (server-streaming) */
     EAMC8003: (request: MessageInitShape<typeof EAMV8002Schema>, opts?: CallOptions): AsyncIterable<EAMV8001> =>
-      mapStream(transport.stream(ORG, APP, "EAMC8003", toBinary(EAMV8002Schema, create(EAMV8002Schema, request)), opts), EAMV8001Schema),
+      mapStream(transport.stream(ORG, APP, "EAMV8001DiscoverService/EAMC8003", toBinary(EAMV8002Schema, create(EAMV8002Schema, request)), opts), EAMV8001Schema),
   /** EAMV8004DiscoverService.EAMC8005 (unary) */
     EAMC8005: async (request: MessageInitShape<typeof EAMV8004Schema>, opts?: CallOptions): Promise<EAMV8004> =>
-      fromBinary(EAMV8004Schema, await transport.unary(ORG, APP, "EAMC8005", toBinary(EAMV8004Schema, create(EAMV8004Schema, request)), opts)),
+      fromBinary(EAMV8004Schema, await transport.unary(ORG, APP, "EAMV8004DiscoverService/EAMC8005", toBinary(EAMV8004Schema, create(EAMV8004Schema, request)), opts)),
   };
 }
 

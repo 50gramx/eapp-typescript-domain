@@ -12,7 +12,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file community/apps/gramx/fifty/zero/epn/epn_metering/entities.proto.
  */
 export const file_community_apps_gramx_fifty_zero_epn_epn_metering_entities: GenFile = /*@__PURE__*/
-  fileDesc("Cj9jb21tdW5pdHkvYXBwcy9ncmFteC9maWZ0eS96ZXJvL2Vwbi9lcG5fbWV0ZXJpbmcvZW50aXRpZXMucHJvdG8SMGNvbW11bml0eS5hcHBzLmdyYW14LmZpZnR5Lnplcm8uZXBuLmVwbl9tZXRlcmluZyIfCglFQU1WMTEwMDESEgoKZWFtdnQxMTAwMRgBIAEoCSKPAgoJRUFNVjExMDAyEi4KCmVhbXZ0MTEwMDIYASABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEhIKCmVhbXZ0MTEwMDMYAiABKAkSLgoKZWFtdnQxMTAwOBgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSLgoKZWFtdnQxMTAwORgEIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSLgoKZWFtdnQxMTAxMBgFIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSLgoKZWFtdnQxMTAxMRgGIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUiHwoJRUFNVjExMDAzEhIKCmVhbXZ0MTEwMDQYASABKAkiYwoJRUFNVjExMDA0EhIKCmVhbXZ0MTEwMDUYASABKAkSLgoKZWFtdnQxMTAwNhgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSEgoKZWFtdnQxMTAwNxgDIAEoCSJHCglFQU1WMTEwMDUSEgoKZWFtdnQxMTAyMBgBIAEoCRISCgplYW12dDExMDIxGAIgASgJEhIKCmVhbXZ0MTEwMjIYAyABKAkinwQKCUVBTVYxMTAwNhISCgplYW12dDExMDIzGAEgASgJEi4KCmVhbXZ0MTEwMjQYAiABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEhIKCmVhbXZ0MTEwMjUYAyABKAkSEgoKZWFtdnQxMTAyNhgEIAEoCRIuCgplYW12dDExMDI3GAUgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDExMDI4GAYgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDExMDI5GAcgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDExMDMwGAggASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDExMDMxGAkgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDExMDMyGAogASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDExMDMzGAsgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDExMDM0GAwgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRISCgplYW12dDExMDM1GA0gASgJEhIKCmVhbXZ0MTEwMzYYDiABKAlCalpoZ2l0aHViLmNvbS81MGdyYW14L2VhcHAtZ29sYW5nLWRvbWFpbi9jb21tdW5pdHkvYXBwcy9ncmFteC9maWZ0eS96ZXJvL2Vwbi9lcG5fbWV0ZXJpbmcvZW50aXRpZXM7ZW50aXRpZXNiBnByb3RvMw", [file_google_protobuf_struct]);
+  fileDesc("Cj9jb21tdW5pdHkvYXBwcy9ncmFteC9maWZ0eS96ZXJvL2Vwbi9lcG5fbWV0ZXJpbmcvZW50aXRpZXMucHJvdG8SMGNvbW11bml0eS5hcHBzLmdyYW14LmZpZnR5Lnplcm8uZXBuLmVwbl9tZXRlcmluZyIfCglFQU1WMTEwMDESEgoKZWFtdnQxMTAwMRgBIAEoCSKPAgoJRUFNVjExMDAyEi4KCmVhbXZ0MTEwMDIYASABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEhIKCmVhbXZ0MTEwMDMYAiABKAkSLgoKZWFtdnQxMTAwOBgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSLgoKZWFtdnQxMTAwORgEIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSLgoKZWFtdnQxMTAxMBgFIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSLgoKZWFtdnQxMTAxMRgGIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUiHwoJRUFNVjExMDAzEhIKCmVhbXZ0MTEwMDQYASABKAkiYwoJRUFNVjExMDA0EhIKCmVhbXZ0MTEwMDUYASABKAkSLgoKZWFtdnQxMTAwNhgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSEgoKZWFtdnQxMTAwNxgDIAEoCSJHCglFQU1WMTEwMDUSEgoKZWFtdnQxMTAyMBgBIAEoCRISCgplYW12dDExMDIxGAIgASgJEhIKCmVhbXZ0MTEwMjIYAyABKAkinwQKCUVBTVYxMTAwNhISCgplYW12dDExMDIzGAEgASgJEi4KCmVhbXZ0MTEwMjQYAiABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEhIKCmVhbXZ0MTEwMjUYAyABKAkSEgoKZWFtdnQxMTAyNhgEIAEoCRIuCgplYW12dDExMDI3GAUgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDExMDI4GAYgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDExMDI5GAcgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDExMDMwGAggASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDExMDMxGAkgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDExMDMyGAogASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDExMDMzGAsgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDExMDM0GAwgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRISCgplYW12dDExMDM1GA0gASgJEhIKCmVhbXZ0MTEwMzYYDiABKAkiHwoJRUFNVjExMDA3EhIKCmVhbXZ0MTEwNDAYASABKAkiHwoJRUFNVjExMDA4EhIKCmVhbXZ0MTEwNDEYASABKAkiHwoJRUFNVjExMDA5EhIKCmVhbXZ0MTEwNDIYASABKAkiMwoJRUFNVjExMDEwEhIKCmVhbXZ0MTEwNDMYASABKAkSEgoKZWFtdnQxMTA0NBgCIAEoCSIzCglFQU1WMTEwMTESEgoKZWFtdnQxMTA0NRgBIAEoCRISCgplYW12dDExMDQ2GAIgASgJIh8KCUVBTVYxMTAxMhISCgplYW12dDExMDQ3GAEgASgJIh8KCUVBTVYxMTAxMxISCgplYW12dDExMDQ4GAEgASgDIjMKCUVBTVYxMTAxNBISCgplYW12dDExMDQ5GAEgASgJEhIKCmVhbXZ0MTEwNTAYAiABKAkiHwoJRUFNVjExMDE1EhIKCmVhbXZ0MTEwNTEYASABKAkiRwoJRUFNVjExMDE2EhIKCmVhbXZ0MTEwNTIYASABKAkSEgoKZWFtdnQxMTA1MxgCIAEoCRISCgplYW12dDExMDU0GAMgASgJIjMKCUVBTVYxMTAxNxISCgplYW12dDExMDU1GAEgASgJEhIKCmVhbXZ0MTEwNTYYAiABKAkiRwoJRUFNVjExMDE4EhIKCmVhbXZ0MTEwNTcYASABKAkSEgoKZWFtdnQxMTA1OBgCIAEoCRISCgplYW12dDExMDU5GAMgASgJQmpaaGdpdGh1Yi5jb20vNTBncmFteC9lYXBwLWdvbGFuZy1kb21haW4vY29tbXVuaXR5L2FwcHMvZ3JhbXgvZmlmdHkvemVyby9lcG4vZXBuX21ldGVyaW5nL2VudGl0aWVzO2VudGl0aWVzYgZwcm90bzM", [file_google_protobuf_struct]);
 
 /**
  * @generated from message community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11001
@@ -225,4 +225,248 @@ export type EAMV11006 = Message<"community.apps.gramx.fifty.zero.epn.epn_meterin
  */
 export const EAMV11006Schema: GenMessage<EAMV11006> = /*@__PURE__*/
   messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_metering_entities, 5);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11007
+ */
+export type EAMV11007 = Message<"community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11007"> & {
+  /**
+   * @generated from field: string eamvt11040 = 1;
+   */
+  eamvt11040: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11007.
+ * Use `create(EAMV11007Schema)` to create a new message.
+ */
+export const EAMV11007Schema: GenMessage<EAMV11007> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_metering_entities, 6);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11008
+ */
+export type EAMV11008 = Message<"community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11008"> & {
+  /**
+   * @generated from field: string eamvt11041 = 1;
+   */
+  eamvt11041: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11008.
+ * Use `create(EAMV11008Schema)` to create a new message.
+ */
+export const EAMV11008Schema: GenMessage<EAMV11008> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_metering_entities, 7);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11009
+ */
+export type EAMV11009 = Message<"community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11009"> & {
+  /**
+   * @generated from field: string eamvt11042 = 1;
+   */
+  eamvt11042: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11009.
+ * Use `create(EAMV11009Schema)` to create a new message.
+ */
+export const EAMV11009Schema: GenMessage<EAMV11009> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_metering_entities, 8);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11010
+ */
+export type EAMV11010 = Message<"community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11010"> & {
+  /**
+   * @generated from field: string eamvt11043 = 1;
+   */
+  eamvt11043: string;
+
+  /**
+   * @generated from field: string eamvt11044 = 2;
+   */
+  eamvt11044: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11010.
+ * Use `create(EAMV11010Schema)` to create a new message.
+ */
+export const EAMV11010Schema: GenMessage<EAMV11010> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_metering_entities, 9);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11011
+ */
+export type EAMV11011 = Message<"community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11011"> & {
+  /**
+   * @generated from field: string eamvt11045 = 1;
+   */
+  eamvt11045: string;
+
+  /**
+   * @generated from field: string eamvt11046 = 2;
+   */
+  eamvt11046: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11011.
+ * Use `create(EAMV11011Schema)` to create a new message.
+ */
+export const EAMV11011Schema: GenMessage<EAMV11011> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_metering_entities, 10);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11012
+ */
+export type EAMV11012 = Message<"community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11012"> & {
+  /**
+   * @generated from field: string eamvt11047 = 1;
+   */
+  eamvt11047: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11012.
+ * Use `create(EAMV11012Schema)` to create a new message.
+ */
+export const EAMV11012Schema: GenMessage<EAMV11012> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_metering_entities, 11);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11013
+ */
+export type EAMV11013 = Message<"community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11013"> & {
+  /**
+   * @generated from field: int64 eamvt11048 = 1;
+   */
+  eamvt11048: bigint;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11013.
+ * Use `create(EAMV11013Schema)` to create a new message.
+ */
+export const EAMV11013Schema: GenMessage<EAMV11013> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_metering_entities, 12);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11014
+ */
+export type EAMV11014 = Message<"community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11014"> & {
+  /**
+   * @generated from field: string eamvt11049 = 1;
+   */
+  eamvt11049: string;
+
+  /**
+   * @generated from field: string eamvt11050 = 2;
+   */
+  eamvt11050: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11014.
+ * Use `create(EAMV11014Schema)` to create a new message.
+ */
+export const EAMV11014Schema: GenMessage<EAMV11014> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_metering_entities, 13);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11015
+ */
+export type EAMV11015 = Message<"community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11015"> & {
+  /**
+   * @generated from field: string eamvt11051 = 1;
+   */
+  eamvt11051: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11015.
+ * Use `create(EAMV11015Schema)` to create a new message.
+ */
+export const EAMV11015Schema: GenMessage<EAMV11015> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_metering_entities, 14);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11016
+ */
+export type EAMV11016 = Message<"community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11016"> & {
+  /**
+   * @generated from field: string eamvt11052 = 1;
+   */
+  eamvt11052: string;
+
+  /**
+   * @generated from field: string eamvt11053 = 2;
+   */
+  eamvt11053: string;
+
+  /**
+   * @generated from field: string eamvt11054 = 3;
+   */
+  eamvt11054: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11016.
+ * Use `create(EAMV11016Schema)` to create a new message.
+ */
+export const EAMV11016Schema: GenMessage<EAMV11016> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_metering_entities, 15);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11017
+ */
+export type EAMV11017 = Message<"community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11017"> & {
+  /**
+   * @generated from field: string eamvt11055 = 1;
+   */
+  eamvt11055: string;
+
+  /**
+   * @generated from field: string eamvt11056 = 2;
+   */
+  eamvt11056: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11017.
+ * Use `create(EAMV11017Schema)` to create a new message.
+ */
+export const EAMV11017Schema: GenMessage<EAMV11017> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_metering_entities, 16);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11018
+ */
+export type EAMV11018 = Message<"community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11018"> & {
+  /**
+   * @generated from field: string eamvt11057 = 1;
+   */
+  eamvt11057: string;
+
+  /**
+   * @generated from field: string eamvt11058 = 2;
+   */
+  eamvt11058: string;
+
+  /**
+   * @generated from field: string eamvt11059 = 3;
+   */
+  eamvt11059: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.epn.epn_metering.EAMV11018.
+ * Use `create(EAMV11018Schema)` to create a new message.
+ */
+export const EAMV11018Schema: GenMessage<EAMV11018> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_metering_entities, 17);
 

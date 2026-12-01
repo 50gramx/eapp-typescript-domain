@@ -12,7 +12,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file community/apps/gramx/fifty/zero/epn/epn_wallet/entities.proto.
  */
 export const file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities: GenFile = /*@__PURE__*/
-  fileDesc("Cj1jb21tdW5pdHkvYXBwcy9ncmFteC9maWZ0eS96ZXJvL2Vwbi9lcG5fd2FsbGV0L2VudGl0aWVzLnByb3RvEi5jb21tdW5pdHkuYXBwcy5ncmFteC5maWZ0eS56ZXJvLmVwbi5lcG5fd2FsbGV0Ih0KCEVBTVY4MTAxEhEKCWVhbXZ0ODEwMRgBIAEoCSJfCghFQU1WODEwMhIRCgllYW12dDgxMDIYASABKAkSEQoJZWFtdnQ4MTAzGAIgASgJEi0KCWVhbXZ0ODEwNBgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWVCaFpmZ2l0aHViLmNvbS81MGdyYW14L2VhcHAtZ29sYW5nLWRvbWFpbi9jb21tdW5pdHkvYXBwcy9ncmFteC9maWZ0eS96ZXJvL2Vwbi9lcG5fd2FsbGV0L2VudGl0aWVzO2VudGl0aWVzYgZwcm90bzM", [file_google_protobuf_struct]);
+  fileDesc("Cj1jb21tdW5pdHkvYXBwcy9ncmFteC9maWZ0eS96ZXJvL2Vwbi9lcG5fd2FsbGV0L2VudGl0aWVzLnByb3RvEi5jb21tdW5pdHkuYXBwcy5ncmFteC5maWZ0eS56ZXJvLmVwbi5lcG5fd2FsbGV0Ih0KCEVBTVY4MTAxEhEKCWVhbXZ0ODEwMRgBIAEoCSJfCghFQU1WODEwMhIRCgllYW12dDgxMDIYASABKAkSEQoJZWFtdnQ4MTAzGAIgASgJEi0KCWVhbXZ0ODEwNBgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUiHQoIRUFNVjgxMDMSEQoJZWFtdnQ4MTA1GAEgASgJIlYKCEVBTVY4MTA0EhEKCWVhbXZ0ODEwNhgBIAEoAxIRCgllYW12dDgxMDcYAiABKAkSEQoJZWFtdnQ4MTA4GAMgASgJEhEKCWVhbXZ0ODEwORgEIAEoCSIdCghFQU1WODEwNRIRCgllYW12dDgxMTAYASABKAMiVgoIRUFNVjgxMDYSEQoJZWFtdnQ4MTExGAEgASgDEhEKCWVhbXZ0ODExMhgCIAEoCRIRCgllYW12dDgxMTMYAyABKAkSEQoJZWFtdnQ4MTE0GAQgASgJIh0KCEVBTVY4MTA3EhEKCWVhbXZ0ODExNRgBIAEoCSJWCghFQU1WODEwOBIRCgllYW12dDgxMTYYASABKAMSEQoJZWFtdnQ4MTE3GAIgASgDEhEKCWVhbXZ0ODExOBgDIAEoAxIRCgllYW12dDgxMTkYBCABKAkiQwoIRUFNVjgxMDkSEQoJZWFtdnQ4MTIwGAEgASgDEhEKCWVhbXZ0ODEyMRgCIAEoAxIRCgllYW12dDgxMjIYAyABKAMiVgoIRUFNVjgxMTASEQoJZWFtdnQ4MTIzGAEgASgDEhEKCWVhbXZ0ODEyNBgCIAEoAxIRCgllYW12dDgxMjUYAyABKAMSEQoJZWFtdnQ4MTI2GAQgASgJQmhaZmdpdGh1Yi5jb20vNTBncmFteC9lYXBwLWdvbGFuZy1kb21haW4vY29tbXVuaXR5L2FwcHMvZ3JhbXgvZmlmdHkvemVyby9lcG4vZXBuX3dhbGxldC9lbnRpdGllcztlbnRpdGllc2IGcHJvdG8z", [file_google_protobuf_struct]);
 
 /**
  * @generated from message community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8101
@@ -57,4 +57,210 @@ export type EAMV8102 = Message<"community.apps.gramx.fifty.zero.epn.epn_wallet.E
  */
 export const EAMV8102Schema: GenMessage<EAMV8102> = /*@__PURE__*/
   messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities, 1);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8103
+ */
+export type EAMV8103 = Message<"community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8103"> & {
+  /**
+   * @generated from field: string eamvt8105 = 1;
+   */
+  eamvt8105: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8103.
+ * Use `create(EAMV8103Schema)` to create a new message.
+ */
+export const EAMV8103Schema: GenMessage<EAMV8103> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities, 2);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8104
+ */
+export type EAMV8104 = Message<"community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8104"> & {
+  /**
+   * @generated from field: int64 eamvt8106 = 1;
+   */
+  eamvt8106: bigint;
+
+  /**
+   * @generated from field: string eamvt8107 = 2;
+   */
+  eamvt8107: string;
+
+  /**
+   * @generated from field: string eamvt8108 = 3;
+   */
+  eamvt8108: string;
+
+  /**
+   * @generated from field: string eamvt8109 = 4;
+   */
+  eamvt8109: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8104.
+ * Use `create(EAMV8104Schema)` to create a new message.
+ */
+export const EAMV8104Schema: GenMessage<EAMV8104> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities, 3);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8105
+ */
+export type EAMV8105 = Message<"community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8105"> & {
+  /**
+   * @generated from field: int64 eamvt8110 = 1;
+   */
+  eamvt8110: bigint;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8105.
+ * Use `create(EAMV8105Schema)` to create a new message.
+ */
+export const EAMV8105Schema: GenMessage<EAMV8105> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities, 4);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8106
+ */
+export type EAMV8106 = Message<"community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8106"> & {
+  /**
+   * @generated from field: int64 eamvt8111 = 1;
+   */
+  eamvt8111: bigint;
+
+  /**
+   * @generated from field: string eamvt8112 = 2;
+   */
+  eamvt8112: string;
+
+  /**
+   * @generated from field: string eamvt8113 = 3;
+   */
+  eamvt8113: string;
+
+  /**
+   * @generated from field: string eamvt8114 = 4;
+   */
+  eamvt8114: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8106.
+ * Use `create(EAMV8106Schema)` to create a new message.
+ */
+export const EAMV8106Schema: GenMessage<EAMV8106> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities, 5);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8107
+ */
+export type EAMV8107 = Message<"community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8107"> & {
+  /**
+   * @generated from field: string eamvt8115 = 1;
+   */
+  eamvt8115: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8107.
+ * Use `create(EAMV8107Schema)` to create a new message.
+ */
+export const EAMV8107Schema: GenMessage<EAMV8107> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities, 6);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8108
+ */
+export type EAMV8108 = Message<"community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8108"> & {
+  /**
+   * @generated from field: int64 eamvt8116 = 1;
+   */
+  eamvt8116: bigint;
+
+  /**
+   * @generated from field: int64 eamvt8117 = 2;
+   */
+  eamvt8117: bigint;
+
+  /**
+   * @generated from field: int64 eamvt8118 = 3;
+   */
+  eamvt8118: bigint;
+
+  /**
+   * @generated from field: string eamvt8119 = 4;
+   */
+  eamvt8119: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8108.
+ * Use `create(EAMV8108Schema)` to create a new message.
+ */
+export const EAMV8108Schema: GenMessage<EAMV8108> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities, 7);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8109
+ */
+export type EAMV8109 = Message<"community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8109"> & {
+  /**
+   * @generated from field: int64 eamvt8120 = 1;
+   */
+  eamvt8120: bigint;
+
+  /**
+   * @generated from field: int64 eamvt8121 = 2;
+   */
+  eamvt8121: bigint;
+
+  /**
+   * @generated from field: int64 eamvt8122 = 3;
+   */
+  eamvt8122: bigint;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8109.
+ * Use `create(EAMV8109Schema)` to create a new message.
+ */
+export const EAMV8109Schema: GenMessage<EAMV8109> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities, 8);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8110
+ */
+export type EAMV8110 = Message<"community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8110"> & {
+  /**
+   * @generated from field: int64 eamvt8123 = 1;
+   */
+  eamvt8123: bigint;
+
+  /**
+   * @generated from field: int64 eamvt8124 = 2;
+   */
+  eamvt8124: bigint;
+
+  /**
+   * @generated from field: int64 eamvt8125 = 3;
+   */
+  eamvt8125: bigint;
+
+  /**
+   * @generated from field: string eamvt8126 = 4;
+   */
+  eamvt8126: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.epn.epn_wallet.EAMV8110.
+ * Use `create(EAMV8110Schema)` to create a new message.
+ */
+export const EAMV8110Schema: GenMessage<EAMV8110> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_wallet_entities, 9);
 

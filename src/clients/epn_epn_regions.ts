@@ -14,7 +14,7 @@ export function createEpnEpnRegionsClient(transport: Transport) {
   return {
   /** EAMV16002DiscoverService.EAMC16001 (unary) */
     EAMC16001: async (request: MessageInitShape<typeof EAMV16001Schema>, opts?: CallOptions): Promise<EAMV16002> =>
-      fromBinary(EAMV16002Schema, await transport.unary(ORG, APP, "EAMC16001", toBinary(EAMV16001Schema, create(EAMV16001Schema, request)), opts)),
+      fromBinary(EAMV16002Schema, await transport.unary(ORG, APP, "EAMV16002DiscoverService/EAMC16001", toBinary(EAMV16001Schema, create(EAMV16001Schema, request)), opts)),
   };
 }
 

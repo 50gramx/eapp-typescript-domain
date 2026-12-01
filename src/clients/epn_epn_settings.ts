@@ -14,10 +14,10 @@ export function createEpnEpnSettingsClient(transport: Transport) {
   return {
   /** EAMV12002DiscoverService.EAMC12001 (unary) */
     EAMC12001: async (request: MessageInitShape<typeof EAMV12001Schema>, opts?: CallOptions): Promise<EAMV12002> =>
-      fromBinary(EAMV12002Schema, await transport.unary(ORG, APP, "EAMC12001", toBinary(EAMV12001Schema, create(EAMV12001Schema, request)), opts)),
+      fromBinary(EAMV12002Schema, await transport.unary(ORG, APP, "EAMV12002DiscoverService/EAMC12001", toBinary(EAMV12001Schema, create(EAMV12001Schema, request)), opts)),
   /** EAMV12002DiscoverService.EAMC12002 (unary) */
     EAMC12002: async (request: MessageInitShape<typeof EAMV12003Schema>, opts?: CallOptions): Promise<EAMV12002> =>
-      fromBinary(EAMV12002Schema, await transport.unary(ORG, APP, "EAMC12002", toBinary(EAMV12003Schema, create(EAMV12003Schema, request)), opts)),
+      fromBinary(EAMV12002Schema, await transport.unary(ORG, APP, "EAMV12002DiscoverService/EAMC12002", toBinary(EAMV12003Schema, create(EAMV12003Schema, request)), opts)),
   };
 }
 

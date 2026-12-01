@@ -14,7 +14,7 @@ export function createEpnEpnHomeClient(transport: Transport) {
   return {
   /** EAMV5002DiscoverService.EAMC5001 (unary) */
     EAMC5001: async (request: MessageInitShape<typeof EAMV5001Schema>, opts?: CallOptions): Promise<EAMV5002> =>
-      fromBinary(EAMV5002Schema, await transport.unary(ORG, APP, "EAMC5001", toBinary(EAMV5001Schema, create(EAMV5001Schema, request)), opts)),
+      fromBinary(EAMV5002Schema, await transport.unary(ORG, APP, "EAMV5002DiscoverService/EAMC5001", toBinary(EAMV5001Schema, create(EAMV5001Schema, request)), opts)),
   };
 }
 

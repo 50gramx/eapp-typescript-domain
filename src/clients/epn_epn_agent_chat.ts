@@ -14,22 +14,22 @@ export function createEpnEpnAgentChatClient(transport: Transport) {
   return {
   /** EAMV6002DiscoverService.EAMC6002 (unary) */
     EAMC6002: async (request: MessageInitShape<typeof EAMV6001Schema>, opts?: CallOptions): Promise<EAMV6002> =>
-      fromBinary(EAMV6002Schema, await transport.unary(ORG, APP, "EAMC6002", toBinary(EAMV6001Schema, create(EAMV6001Schema, request)), opts)),
+      fromBinary(EAMV6002Schema, await transport.unary(ORG, APP, "EAMV6002DiscoverService/EAMC6002", toBinary(EAMV6001Schema, create(EAMV6001Schema, request)), opts)),
   /** EAMV6002DiscoverService.EAMC6003 (server-streaming) */
     EAMC6003: (request: MessageInitShape<typeof EAMV6001Schema>, opts?: CallOptions): AsyncIterable<EAMV6002> =>
-      mapStream(transport.stream(ORG, APP, "EAMC6003", toBinary(EAMV6001Schema, create(EAMV6001Schema, request)), opts), EAMV6002Schema),
+      mapStream(transport.stream(ORG, APP, "EAMV6002DiscoverService/EAMC6003", toBinary(EAMV6001Schema, create(EAMV6001Schema, request)), opts), EAMV6002Schema),
   /** EAMV6008DiscoverService.EAMC6004 (unary) */
     EAMC6004: async (request: MessageInitShape<typeof EAMV6007Schema>, opts?: CallOptions): Promise<EAMV6008> =>
-      fromBinary(EAMV6008Schema, await transport.unary(ORG, APP, "EAMC6004", toBinary(EAMV6007Schema, create(EAMV6007Schema, request)), opts)),
+      fromBinary(EAMV6008Schema, await transport.unary(ORG, APP, "EAMV6008DiscoverService/EAMC6004", toBinary(EAMV6007Schema, create(EAMV6007Schema, request)), opts)),
   /** EAMV6010DiscoverService.EAMC6005 (unary) */
     EAMC6005: async (request: MessageInitShape<typeof EAMV6009Schema>, opts?: CallOptions): Promise<EAMV6010> =>
-      fromBinary(EAMV6010Schema, await transport.unary(ORG, APP, "EAMC6005", toBinary(EAMV6009Schema, create(EAMV6009Schema, request)), opts)),
+      fromBinary(EAMV6010Schema, await transport.unary(ORG, APP, "EAMV6010DiscoverService/EAMC6005", toBinary(EAMV6009Schema, create(EAMV6009Schema, request)), opts)),
   /** EAMV6012DiscoverService.EAMC6006 (unary) */
     EAMC6006: async (request: MessageInitShape<typeof EAMV6011Schema>, opts?: CallOptions): Promise<EAMV6012> =>
-      fromBinary(EAMV6012Schema, await transport.unary(ORG, APP, "EAMC6006", toBinary(EAMV6011Schema, create(EAMV6011Schema, request)), opts)),
+      fromBinary(EAMV6012Schema, await transport.unary(ORG, APP, "EAMV6012DiscoverService/EAMC6006", toBinary(EAMV6011Schema, create(EAMV6011Schema, request)), opts)),
   /** EAMV6014DiscoverService.EAMC6007 (unary) */
     EAMC6007: async (request: MessageInitShape<typeof EAMV6013Schema>, opts?: CallOptions): Promise<EAMV6014> =>
-      fromBinary(EAMV6014Schema, await transport.unary(ORG, APP, "EAMC6007", toBinary(EAMV6013Schema, create(EAMV6013Schema, request)), opts)),
+      fromBinary(EAMV6014Schema, await transport.unary(ORG, APP, "EAMV6014DiscoverService/EAMC6007", toBinary(EAMV6013Schema, create(EAMV6013Schema, request)), opts)),
   };
 }
 

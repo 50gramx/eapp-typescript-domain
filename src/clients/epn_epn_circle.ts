@@ -14,19 +14,19 @@ export function createEpnEpnCircleClient(transport: Transport) {
   return {
   /** EAMV15002DiscoverService.EAMC15001 (unary) */
     EAMC15001: async (request: MessageInitShape<typeof EAMV15001Schema>, opts?: CallOptions): Promise<EAMV15002> =>
-      fromBinary(EAMV15002Schema, await transport.unary(ORG, APP, "EAMC15001", toBinary(EAMV15001Schema, create(EAMV15001Schema, request)), opts)),
+      fromBinary(EAMV15002Schema, await transport.unary(ORG, APP, "EAMV15002DiscoverService/EAMC15001", toBinary(EAMV15001Schema, create(EAMV15001Schema, request)), opts)),
   /** EAMV15004DiscoverService.EAMC15002 (unary) */
     EAMC15002: async (request: MessageInitShape<typeof EAMV15003Schema>, opts?: CallOptions): Promise<EAMV15004> =>
-      fromBinary(EAMV15004Schema, await transport.unary(ORG, APP, "EAMC15002", toBinary(EAMV15003Schema, create(EAMV15003Schema, request)), opts)),
+      fromBinary(EAMV15004Schema, await transport.unary(ORG, APP, "EAMV15004DiscoverService/EAMC15002", toBinary(EAMV15003Schema, create(EAMV15003Schema, request)), opts)),
   /** EAMV15004DiscoverService.EAMC15003 (unary) */
     EAMC15003: async (request: MessageInitShape<typeof EAMV15005Schema>, opts?: CallOptions): Promise<EAMV15004> =>
-      fromBinary(EAMV15004Schema, await transport.unary(ORG, APP, "EAMC15003", toBinary(EAMV15005Schema, create(EAMV15005Schema, request)), opts)),
+      fromBinary(EAMV15004Schema, await transport.unary(ORG, APP, "EAMV15004DiscoverService/EAMC15003", toBinary(EAMV15005Schema, create(EAMV15005Schema, request)), opts)),
   /** EAMV15004DiscoverService.EAMC15004 (unary) */
     EAMC15004: async (request: MessageInitShape<typeof EAMV15006Schema>, opts?: CallOptions): Promise<EAMV15004> =>
-      fromBinary(EAMV15004Schema, await transport.unary(ORG, APP, "EAMC15004", toBinary(EAMV15006Schema, create(EAMV15006Schema, request)), opts)),
+      fromBinary(EAMV15004Schema, await transport.unary(ORG, APP, "EAMV15004DiscoverService/EAMC15004", toBinary(EAMV15006Schema, create(EAMV15006Schema, request)), opts)),
   /** EAMV15004DiscoverService.EAMC15005 (unary) */
     EAMC15005: async (request: MessageInitShape<typeof EAMV15007Schema>, opts?: CallOptions): Promise<EAMV15004> =>
-      fromBinary(EAMV15004Schema, await transport.unary(ORG, APP, "EAMC15005", toBinary(EAMV15007Schema, create(EAMV15007Schema, request)), opts)),
+      fromBinary(EAMV15004Schema, await transport.unary(ORG, APP, "EAMV15004DiscoverService/EAMC15005", toBinary(EAMV15007Schema, create(EAMV15007Schema, request)), opts)),
   };
 }
 

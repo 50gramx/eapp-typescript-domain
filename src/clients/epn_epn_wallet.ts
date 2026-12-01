@@ -14,7 +14,7 @@ export function createEpnEpnWalletClient(transport: Transport) {
   return {
   /** EAMV8102DiscoverService.EAMC8101 (unary) */
     EAMC8101: async (request: MessageInitShape<typeof EAMV8101Schema>, opts?: CallOptions): Promise<EAMV8102> =>
-      fromBinary(EAMV8102Schema, await transport.unary(ORG, APP, "EAMC8101", toBinary(EAMV8101Schema, create(EAMV8101Schema, request)), opts)),
+      fromBinary(EAMV8102Schema, await transport.unary(ORG, APP, "EAMV8102DiscoverService/EAMC8101", toBinary(EAMV8101Schema, create(EAMV8101Schema, request)), opts)),
   };
 }
 
