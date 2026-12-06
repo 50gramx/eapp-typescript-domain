@@ -69,3 +69,15 @@ export * as EpnEpnWalletEntities from "./gen/community/apps/gramx/fifty/zero/epn
 export * as EthosMeshDemoEAMV8001Service from "./gen/community/apps/gramx/fifty/zero/ethos/mesh_demo/EAMV8001_service_pb.js";
 export * as EthosMeshDemoEAMV8004Service from "./gen/community/apps/gramx/fifty/zero/ethos/mesh_demo/EAMV8004_service_pb.js";
 export * as EthosMeshDemoEntities from "./gen/community/apps/gramx/fifty/zero/ethos/mesh_demo/entities_pb.js";
+export * as FiftygramxPortfolioEAMV27002Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/EAMV27002_service_pb.js";
+export * as FiftygramxPortfolioEAMV27004Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/EAMV27004_service_pb.js";
+export * as FiftygramxPortfolioEAMV27006Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/EAMV27006_service_pb.js";
+export * as FiftygramxPortfolioEAMV27008Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/EAMV27008_service_pb.js";
+export * as FiftygramxPortfolioEAMV27010Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/EAMV27010_service_pb.js";
+export * as FiftygramxPortfolioEAMV27012Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/EAMV27012_service_pb.js";
+export * as FiftygramxPortfolioEAMV27021Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/EAMV27021_service_pb.js";
+export * as FiftygramxPortfolioEAMV27026Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/EAMV27026_service_pb.js";
+export * as FiftygramxPortfolioEAMV27028Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/EAMV27028_service_pb.js";
+export * as FiftygramxPortfolioEAMV27029Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/EAMV27029_service_pb.js";
+export * as FiftygramxPortfolioEAMV27030Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/EAMV27030_service_pb.js";
+export * as FiftygramxPortfolioEntities from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/entities_pb.js";
