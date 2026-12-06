@@ -15,6 +15,7 @@ export * from "./clients/epn_epn_regions.js";
 export * from "./clients/epn_epn_settings.js";
 export * from "./clients/epn_epn_wallet.js";
 export * from "./clients/ethos_mesh_demo.js";
+export * from "./clients/fiftygramx_portfolio.js";
 export * as EpnEpnAgentChatEAMV6002Service from "./gen/community/apps/gramx/fifty/zero/epn/epn_agent_chat/EAMV6002_service_pb.js";
 export * as EpnEpnAgentChatEAMV6008Service from "./gen/community/apps/gramx/fifty/zero/epn/epn_agent_chat/EAMV6008_service_pb.js";
 export * as EpnEpnAgentChatEAMV6010Service from "./gen/community/apps/gramx/fifty/zero/epn/epn_agent_chat/EAMV6010_service_pb.js";
