@@ -12,7 +12,7 @@ import type { JsonObject, Message } from "@bufbuild/protobuf";
  * Describes the file community/apps/gramx/fifty/zero/fiftygramx/portfolio/entities.proto.
  */
 export const file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities: GenFile = /*@__PURE__*/
-  fileDesc("CkNjb21tdW5pdHkvYXBwcy9ncmFteC9maWZ0eS96ZXJvL2ZpZnR5Z3JhbXgvcG9ydGZvbGlvL2VudGl0aWVzLnByb3RvEjRjb21tdW5pdHkuYXBwcy5ncmFteC5maWZ0eS56ZXJvLmZpZnR5Z3JhbXgucG9ydGZvbGlvIkcKCUVBTVYyNzAwMRISCgplYW12dDI3MDAxGAEgASgJEhIKCmVhbXZ0MjcwMDIYAiABKAkSEgoKZWFtdnQyNzAwMxgDIAEoCSJPCglFQU1WMjcwMDISLgoKZWFtdnQyNzAwNBgBIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSEgoKZWFtdnQyNzAwNRgCIAEoCSK/AQoJRUFNVjI3MDAzEhIKCmVhbXZ0MjcwMDYYASABKAkSEgoKZWFtdnQyNzAwNxgCIAEoCRISCgplYW12dDI3MDA4GAMgASgJEhIKCmVhbXZ0MjcwMDkYBCABKAkSEgoKZWFtdnQyNzAxMBgFIAEoCRISCgplYW12dDI3MDExGAYgASgJEhIKCmVhbXZ0MjcwMTIYByABKAkSEgoKZWFtdnQyNzAxMxgIIAEoCRISCgplYW12dDI3MDE0GAkgASgJIoMBCglFQU1WMjcwMDQSEgoKZWFtdnQyNzAxNRgBIAEoCRISCgplYW12dDI3MDE2GAIgASgJEhIKCmVhbXZ0MjcwMTcYAyABKAkSEgoKZWFtdnQyNzAxOBgEIAEoCRISCgplYW12dDI3MDE5GAUgASgJEhIKCmVhbXZ0MjcwMjAYBiABKAkiMwoJRUFNVjI3MDA1EhIKCmVhbXZ0MjcwMjEYASABKAkSEgoKZWFtdnQyNzAyMhgCIAEoCSJgCglFQU1WMjcwMDYSKwoKZWFtdnQyNzAyMxgBIAEoCzIXLmdvb2dsZS5wcm90b2J1Zi5TdHJ1Y3QSEgoKZWFtdnQyNzAyNBgCIAEoCRISCgplYW12dDI3MDI1GAMgASgJIh8KCUVBTVYyNzAwNxISCgplYW12dDI3MDI2GAEgASgJIjMKCUVBTVYyNzAwOBISCgplYW12dDI3MDI3GAEgASgIEhIKCmVhbXZ0MjcwMjgYAiABKAkiMwoJRUFNVjI3MDA5EhIKCmVhbXZ0MjcwMjkYASABKAkSEgoKZWFtdnQyNzAzMBgCIAEoCSL/AQoJRUFNVjI3MDEwEhIKCmVhbXZ0MjcwMzEYASABKAkSEgoKZWFtdnQyNzAzMhgCIAEoCRIuCgplYW12dDI3MDMzGAMgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDI3MDM0GAQgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDI3MDM1GAUgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRISCgplYW12dDI3MDM2GAYgASgDEhIKCmVhbXZ0MjcwMzcYByABKAkSEgoKZWFtdnQyNzAzOBgIIAEoCSIfCglFQU1WMjcwMTESEgoKZWFtdnQyNzAzORgBIAEoCSJHCglFQU1WMjcwMTISEgoKZWFtdnQyNzA0MBgBIAEoCRISCgplYW12dDI3MDQxGAIgASgJEhIKCmVhbXZ0MjcwNDIYAyABKAkiHwoJRUFNVjI3MDIwEhIKCmVhbXZ0MjcwNDMYASABKAkinQIKCUVBTVYyNzAyMRIrCgplYW12dDI3MDQ0GAEgASgLMhcuZ29vZ2xlLnByb3RvYnVmLlN0cnVjdBIuCgplYW12dDI3MDQ1GAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDI3MDQ2GAMgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRISCgplYW12dDI3MDQ3GAQgASgJEisKCmVhbXZ0MjcwNDgYBSABKAsyFy5nb29nbGUucHJvdG9idWYuU3RydWN0Ei4KCmVhbXZ0MjcwNDkYBiABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEhIKCmVhbXZ0MjcwNTAYByABKAkinwEKCUVBTVYyNzAyMhISCgplYW12dDI3MDUxGAEgASgJEhIKCmVhbXZ0MjcwNTIYAiABKAkSEgoKZWFtdnQyNzA1MxgDIAEoCRISCgplYW12dDI3MDU0GAQgASgJEhIKCmVhbXZ0MjcwNTUYBSABKAkSLgoKZWFtdnQyNzA1NhgGIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUiRwoJRUFNVjI3MDIzEhIKCmVhbXZ0MjcwNTcYASABKAkSEgoKZWFtdnQyNzA1OBgCIAEoCRISCgplYW12dDI3MDU5GAMgASgJIkcKCUVBTVYyNzAyNBISCgplYW12dDI3MDYwGAEgASgJEhIKCmVhbXZ0MjcwNjEYAiABKAkSEgoKZWFtdnQyNzA2MhgDIAEoCSJPCglFQU1WMjcwMjUSEgoKZWFtdnQyNzA2MxgBIAEoCRIuCgplYW12dDI3MDY0GAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZSJPCglFQU1WMjcwMjYSLgoKZWFtdnQyNzA2NRgBIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSEgoKZWFtdnQyNzA2NhgCIAEoCSJvCglFQU1WMjcwMjcSEgoKZWFtdnQyNzA2NxgBIAEoCRISCgplYW12dDI3MDY4GAIgASgJEhIKCmVhbXZ0MjcwNjkYAyABKAkSEgoKZWFtdnQyNzA3MBgEIAEoCRISCgplYW12dDI3MDcxGAUgASgJIncKCUVBTVYyNzAyOBISCgplYW12dDI3MDcyGAEgASgJEi4KCmVhbXZ0MjcwNzMYAiABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEhIKCmVhbXZ0MjcwNzQYAyABKAgSEgoKZWFtdnQyNzA3NRgEIAEoCSKnAQoJRUFNVjI3MDI5EhIKCmVhbXZ0MjcwNzYYASABKAkSLgoKZWFtdnQyNzA3NxgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSLgoKZWFtdnQyNzA3OBgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSEgoKZWFtdnQyNzA3ORgEIAEoCRISCgplYW12dDI3MDgwGAUgASgJIrMBCglFQU1WMjcwMzASEgoKZWFtdnQyNzA4MRgBIAEoCRISCgplYW12dDI3MDgyGAIgASgJEhIKCmVhbXZ0MjcwODMYAyABKAkSEgoKZWFtdnQyNzA4NBgEIAEoCRISCgplYW12dDI3MDg1GAUgASgJEi4KCmVhbXZ0MjcwODYYBiABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEhIKCmVhbXZ0MjcwODcYByABKAkiMwoJRUFNVjI3MDMxEhIKCmVhbXZ0MjcwODgYASABKAkSEgoKZWFtdnQyNzA4ORgCIAEoCEJuWmxnaXRodWIuY29tLzUwZ3JhbXgvZWFwcC1nb2xhbmctZG9tYWluL2NvbW11bml0eS9hcHBzL2dyYW14L2ZpZnR5L3plcm8vZmlmdHlncmFteC9wb3J0Zm9saW8vZW50aXRpZXM7ZW50aXRpZXNiBnByb3RvMw", [file_google_protobuf_struct]);
+  fileDesc("CkNjb21tdW5pdHkvYXBwcy9ncmFteC9maWZ0eS96ZXJvL2ZpZnR5Z3JhbXgvcG9ydGZvbGlvL2VudGl0aWVzLnByb3RvEjRjb21tdW5pdHkuYXBwcy5ncmFteC5maWZ0eS56ZXJvLmZpZnR5Z3JhbXgucG9ydGZvbGlvIkcKCUVBTVYyNzAwMRISCgplYW12dDI3MDAxGAEgASgJEhIKCmVhbXZ0MjcwMDIYAiABKAkSEgoKZWFtdnQyNzAwMxgDIAEoCSJPCglFQU1WMjcwMDISLgoKZWFtdnQyNzAwNBgBIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSEgoKZWFtdnQyNzAwNRgCIAEoCSK/AQoJRUFNVjI3MDAzEhIKCmVhbXZ0MjcwMDYYASABKAkSEgoKZWFtdnQyNzAwNxgCIAEoCRISCgplYW12dDI3MDA4GAMgASgJEhIKCmVhbXZ0MjcwMDkYBCABKAkSEgoKZWFtdnQyNzAxMBgFIAEoCRISCgplYW12dDI3MDExGAYgASgJEhIKCmVhbXZ0MjcwMTIYByABKAkSEgoKZWFtdnQyNzAxMxgIIAEoCRISCgplYW12dDI3MDE0GAkgASgJIoMBCglFQU1WMjcwMDQSEgoKZWFtdnQyNzAxNRgBIAEoCRISCgplYW12dDI3MDE2GAIgASgJEhIKCmVhbXZ0MjcwMTcYAyABKAkSEgoKZWFtdnQyNzAxOBgEIAEoCRISCgplYW12dDI3MDE5GAUgASgJEhIKCmVhbXZ0MjcwMjAYBiABKAkiMwoJRUFNVjI3MDA1EhIKCmVhbXZ0MjcwMjEYASABKAkSEgoKZWFtdnQyNzAyMhgCIAEoCSJgCglFQU1WMjcwMDYSKwoKZWFtdnQyNzAyMxgBIAEoCzIXLmdvb2dsZS5wcm90b2J1Zi5TdHJ1Y3QSEgoKZWFtdnQyNzAyNBgCIAEoCRISCgplYW12dDI3MDI1GAMgASgJIh8KCUVBTVYyNzAwNxISCgplYW12dDI3MDI2GAEgASgJIjMKCUVBTVYyNzAwOBISCgplYW12dDI3MDI3GAEgASgIEhIKCmVhbXZ0MjcwMjgYAiABKAkiMwoJRUFNVjI3MDA5EhIKCmVhbXZ0MjcwMjkYASABKAkSEgoKZWFtdnQyNzAzMBgCIAEoCSL/AQoJRUFNVjI3MDEwEhIKCmVhbXZ0MjcwMzEYASABKAkSEgoKZWFtdnQyNzAzMhgCIAEoCRIuCgplYW12dDI3MDMzGAMgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDI3MDM0GAQgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDI3MDM1GAUgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRISCgplYW12dDI3MDM2GAYgASgDEhIKCmVhbXZ0MjcwMzcYByABKAkSEgoKZWFtdnQyNzAzOBgIIAEoCSIfCglFQU1WMjcwMTESEgoKZWFtdnQyNzAzORgBIAEoCSJHCglFQU1WMjcwMTISEgoKZWFtdnQyNzA0MBgBIAEoCRISCgplYW12dDI3MDQxGAIgASgJEhIKCmVhbXZ0MjcwNDIYAyABKAkiHwoJRUFNVjI3MDIwEhIKCmVhbXZ0MjcwNDMYASABKAkinQIKCUVBTVYyNzAyMRIrCgplYW12dDI3MDQ0GAEgASgLMhcuZ29vZ2xlLnByb3RvYnVmLlN0cnVjdBIuCgplYW12dDI3MDQ1GAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDI3MDQ2GAMgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRISCgplYW12dDI3MDQ3GAQgASgJEisKCmVhbXZ0MjcwNDgYBSABKAsyFy5nb29nbGUucHJvdG9idWYuU3RydWN0Ei4KCmVhbXZ0MjcwNDkYBiABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEhIKCmVhbXZ0MjcwNTAYByABKAkinwEKCUVBTVYyNzAyMhISCgplYW12dDI3MDUxGAEgASgJEhIKCmVhbXZ0MjcwNTIYAiABKAkSEgoKZWFtdnQyNzA1MxgDIAEoCRISCgplYW12dDI3MDU0GAQgASgJEhIKCmVhbXZ0MjcwNTUYBSABKAkSLgoKZWFtdnQyNzA1NhgGIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUiRwoJRUFNVjI3MDIzEhIKCmVhbXZ0MjcwNTcYASABKAkSEgoKZWFtdnQyNzA1OBgCIAEoCRISCgplYW12dDI3MDU5GAMgASgJIkcKCUVBTVYyNzAyNBISCgplYW12dDI3MDYwGAEgASgJEhIKCmVhbXZ0MjcwNjEYAiABKAkSEgoKZWFtdnQyNzA2MhgDIAEoCSJPCglFQU1WMjcwMjUSEgoKZWFtdnQyNzA2MxgBIAEoCRIuCgplYW12dDI3MDY0GAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZSJPCglFQU1WMjcwMjYSLgoKZWFtdnQyNzA2NRgBIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSEgoKZWFtdnQyNzA2NhgCIAEoCSJvCglFQU1WMjcwMjcSEgoKZWFtdnQyNzA2NxgBIAEoCRISCgplYW12dDI3MDY4GAIgASgJEhIKCmVhbXZ0MjcwNjkYAyABKAkSEgoKZWFtdnQyNzA3MBgEIAEoCRISCgplYW12dDI3MDcxGAUgASgJIncKCUVBTVYyNzAyOBISCgplYW12dDI3MDcyGAEgASgJEi4KCmVhbXZ0MjcwNzMYAiABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEhIKCmVhbXZ0MjcwNzQYAyABKAgSEgoKZWFtdnQyNzA3NRgEIAEoCSKnAQoJRUFNVjI3MDI5EhIKCmVhbXZ0MjcwNzYYASABKAkSLgoKZWFtdnQyNzA3NxgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSLgoKZWFtdnQyNzA3OBgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSEgoKZWFtdnQyNzA3ORgEIAEoCRISCgplYW12dDI3MDgwGAUgASgJIrMBCglFQU1WMjcwMzASEgoKZWFtdnQyNzA4MRgBIAEoCRISCgplYW12dDI3MDgyGAIgASgJEhIKCmVhbXZ0MjcwODMYAyABKAkSEgoKZWFtdnQyNzA4NBgEIAEoCRISCgplYW12dDI3MDg1GAUgASgJEi4KCmVhbXZ0MjcwODYYBiABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEhIKCmVhbXZ0MjcwODcYByABKAkiMwoJRUFNVjI3MDMxEhIKCmVhbXZ0MjcwODgYASABKAkSEgoKZWFtdnQyNzA4ORgCIAEoCCIfCglFQU1WMjcwMzISEgoKZWFtdnQyNzA5MBgBIAEoCSJPCglFQU1WMjcwMzMSLgoKZWFtdnQyNzA5MRgBIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSEgoKZWFtdnQyNzA5MhgCIAEoCSJHCglFQU1WMjcwMzQSEgoKZWFtdnQyNzA5MxgBIAEoCRISCgplYW12dDI3MDk0GAIgASgJEhIKCmVhbXZ0MjcwOTUYAyABKAkieQoJRUFNVjI3MDM2EisKCmVhbXZ0MjcxMDEYASABKAsyFy5nb29nbGUucHJvdG9idWYuU3RydWN0EisKCmVhbXZ0MjcxMDIYAiABKAsyFy5nb29nbGUucHJvdG9idWYuU3RydWN0EhIKCmVhbXZ0MjcxMDMYAyABKAkibwoJRUFNVjI3MDM1EhIKCmVhbXZ0MjcwOTYYASABKAkSEgoKZWFtdnQyNzA5NxgCIAEoCRISCgplYW12dDI3MDk4GAMgASgJEhIKCmVhbXZ0MjcwOTkYBCABKAkSEgoKZWFtdnQyNzEwMBgFIAEoCSIfCglFQU1WMjcwMzcSEgoKZWFtdnQyNzEwNBgBIAEoCSJMCglFQU1WMjcwMzkSKwoKZWFtdnQyNzExOBgBIAEoCzIXLmdvb2dsZS5wcm90b2J1Zi5TdHJ1Y3QSEgoKZWFtdnQyNzExORgCIAEoCSKrAgoJRUFNVjI3MDM4EhIKCmVhbXZ0MjcxMDUYASABKAkSEgoKZWFtdnQyNzEwNhgCIAEoCRISCgplYW12dDI3MTA3GAMgASgJEhIKCmVhbXZ0MjcxMDgYBCABKAkSEgoKZWFtdnQyNzEwORgFIAEoCRISCgplYW12dDI3MTEwGAYgASgJEhIKCmVhbXZ0MjcxMTEYByABKAkSLgoKZWFtdnQyNzExMhgIIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSEgoKZWFtdnQyNzExMxgJIAEoCRISCgplYW12dDI3MTE0GAogASgJEhIKCmVhbXZ0MjcxMTUYCyABKAkSEgoKZWFtdnQyNzExNhgMIAEoCRISCgplYW12dDI3MTE3GA0gASgJIh8KCUVBTVYyNzA0MRISCgplYW12dDI3MTIxGAEgASgJIk8KCUVBTVYyNzA0MhIuCgplYW12dDI3MTIyGAEgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRISCgplYW12dDI3MTIzGAIgASgJIh8KCUVBTVYyNzA0MBISCgplYW12dDI3MTIwGAEgASgJInwKCUVBTVYyNzA0NhIrCgplYW12dDI3MTQzGAEgASgLMhcuZ29vZ2xlLnByb3RvYnVmLlN0cnVjdBIuCgplYW12dDI3MTQ0GAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRISCgplYW12dDI3MTQ1GAMgASgJIosCCglFQU1WMjcwNDMSEgoKZWFtdnQyNzEyNBgBIAEoCRISCgplYW12dDI3MTI1GAIgASgJEhIKCmVhbXZ0MjcxMjYYAyABKAkSEgoKZWFtdnQyNzEyNxgEIAEoCRIuCgplYW12dDI3MTI4GAUgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDI3MTI5GAYgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRISCgplYW12dDI3MTMwGAcgASgJEhIKCmVhbXZ0MjcxMzEYCCABKAkSEgoKZWFtdnQyNzEzMhgJIAEoCBISCgplYW12dDI3MTMzGAogASgJIm8KCUVBTVYyNzA0NBISCgplYW12dDI3MTM0GAEgASgJEhIKCmVhbXZ0MjcxMzUYAiABKAkSEgoKZWFtdnQyNzEzNhgDIAEoCRISCgplYW12dDI3MTM3GAQgASgJEhIKCmVhbXZ0MjcxMzgYBSABKAkiWwoJRUFNVjI3MDQ1EhIKCmVhbXZ0MjcxMzkYASABKAkSEgoKZWFtdnQyNzE0MBgCIAEoCRISCgplYW12dDI3MTQxGAMgASgJEhIKCmVhbXZ0MjcxNDIYBCABKAhCblpsZ2l0aHViLmNvbS81MGdyYW14L2VhcHAtZ29sYW5nLWRvbWFpbi9jb21tdW5pdHkvYXBwcy9ncmFteC9maWZ0eS96ZXJvL2ZpZnR5Z3JhbXgvcG9ydGZvbGlvL2VudGl0aWVzO2VudGl0aWVzYgZwcm90bzM", [file_google_protobuf_struct]);
 
 /**
  * @generated from message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27001
@@ -746,4 +746,464 @@ export type EAMV27031 = Message<"community.apps.gramx.fifty.zero.fiftygramx.port
  */
 export const EAMV27031Schema: GenMessage<EAMV27031> = /*@__PURE__*/
   messageDesc(file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities, 23);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27032
+ */
+export type EAMV27032 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27032"> & {
+  /**
+   * @generated from field: string eamvt27090 = 1;
+   */
+  eamvt27090: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27032.
+ * Use `create(EAMV27032Schema)` to create a new message.
+ */
+export const EAMV27032Schema: GenMessage<EAMV27032> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities, 24);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27033
+ */
+export type EAMV27033 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27033"> & {
+  /**
+   * @generated from field: google.protobuf.ListValue eamvt27091 = 1;
+   */
+  eamvt27091?: ListValue | undefined;
+
+  /**
+   * @generated from field: string eamvt27092 = 2;
+   */
+  eamvt27092: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27033.
+ * Use `create(EAMV27033Schema)` to create a new message.
+ */
+export const EAMV27033Schema: GenMessage<EAMV27033> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities, 25);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27034
+ */
+export type EAMV27034 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27034"> & {
+  /**
+   * @generated from field: string eamvt27093 = 1;
+   */
+  eamvt27093: string;
+
+  /**
+   * @generated from field: string eamvt27094 = 2;
+   */
+  eamvt27094: string;
+
+  /**
+   * @generated from field: string eamvt27095 = 3;
+   */
+  eamvt27095: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27034.
+ * Use `create(EAMV27034Schema)` to create a new message.
+ */
+export const EAMV27034Schema: GenMessage<EAMV27034> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities, 26);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27036
+ */
+export type EAMV27036 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27036"> & {
+  /**
+   * @generated from field: google.protobuf.Struct eamvt27101 = 1;
+   */
+  eamvt27101?: JsonObject | undefined;
+
+  /**
+   * @generated from field: google.protobuf.Struct eamvt27102 = 2;
+   */
+  eamvt27102?: JsonObject | undefined;
+
+  /**
+   * @generated from field: string eamvt27103 = 3;
+   */
+  eamvt27103: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27036.
+ * Use `create(EAMV27036Schema)` to create a new message.
+ */
+export const EAMV27036Schema: GenMessage<EAMV27036> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities, 27);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27035
+ */
+export type EAMV27035 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27035"> & {
+  /**
+   * @generated from field: string eamvt27096 = 1;
+   */
+  eamvt27096: string;
+
+  /**
+   * @generated from field: string eamvt27097 = 2;
+   */
+  eamvt27097: string;
+
+  /**
+   * @generated from field: string eamvt27098 = 3;
+   */
+  eamvt27098: string;
+
+  /**
+   * @generated from field: string eamvt27099 = 4;
+   */
+  eamvt27099: string;
+
+  /**
+   * @generated from field: string eamvt27100 = 5;
+   */
+  eamvt27100: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27035.
+ * Use `create(EAMV27035Schema)` to create a new message.
+ */
+export const EAMV27035Schema: GenMessage<EAMV27035> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities, 28);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27037
+ */
+export type EAMV27037 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27037"> & {
+  /**
+   * @generated from field: string eamvt27104 = 1;
+   */
+  eamvt27104: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27037.
+ * Use `create(EAMV27037Schema)` to create a new message.
+ */
+export const EAMV27037Schema: GenMessage<EAMV27037> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities, 29);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27039
+ */
+export type EAMV27039 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27039"> & {
+  /**
+   * @generated from field: google.protobuf.Struct eamvt27118 = 1;
+   */
+  eamvt27118?: JsonObject | undefined;
+
+  /**
+   * @generated from field: string eamvt27119 = 2;
+   */
+  eamvt27119: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27039.
+ * Use `create(EAMV27039Schema)` to create a new message.
+ */
+export const EAMV27039Schema: GenMessage<EAMV27039> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities, 30);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27038
+ */
+export type EAMV27038 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27038"> & {
+  /**
+   * @generated from field: string eamvt27105 = 1;
+   */
+  eamvt27105: string;
+
+  /**
+   * @generated from field: string eamvt27106 = 2;
+   */
+  eamvt27106: string;
+
+  /**
+   * @generated from field: string eamvt27107 = 3;
+   */
+  eamvt27107: string;
+
+  /**
+   * @generated from field: string eamvt27108 = 4;
+   */
+  eamvt27108: string;
+
+  /**
+   * @generated from field: string eamvt27109 = 5;
+   */
+  eamvt27109: string;
+
+  /**
+   * @generated from field: string eamvt27110 = 6;
+   */
+  eamvt27110: string;
+
+  /**
+   * @generated from field: string eamvt27111 = 7;
+   */
+  eamvt27111: string;
+
+  /**
+   * @generated from field: google.protobuf.ListValue eamvt27112 = 8;
+   */
+  eamvt27112?: ListValue | undefined;
+
+  /**
+   * @generated from field: string eamvt27113 = 9;
+   */
+  eamvt27113: string;
+
+  /**
+   * @generated from field: string eamvt27114 = 10;
+   */
+  eamvt27114: string;
+
+  /**
+   * @generated from field: string eamvt27115 = 11;
+   */
+  eamvt27115: string;
+
+  /**
+   * @generated from field: string eamvt27116 = 12;
+   */
+  eamvt27116: string;
+
+  /**
+   * @generated from field: string eamvt27117 = 13;
+   */
+  eamvt27117: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27038.
+ * Use `create(EAMV27038Schema)` to create a new message.
+ */
+export const EAMV27038Schema: GenMessage<EAMV27038> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities, 31);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27041
+ */
+export type EAMV27041 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27041"> & {
+  /**
+   * @generated from field: string eamvt27121 = 1;
+   */
+  eamvt27121: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27041.
+ * Use `create(EAMV27041Schema)` to create a new message.
+ */
+export const EAMV27041Schema: GenMessage<EAMV27041> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities, 32);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27042
+ */
+export type EAMV27042 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27042"> & {
+  /**
+   * @generated from field: google.protobuf.ListValue eamvt27122 = 1;
+   */
+  eamvt27122?: ListValue | undefined;
+
+  /**
+   * @generated from field: string eamvt27123 = 2;
+   */
+  eamvt27123: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27042.
+ * Use `create(EAMV27042Schema)` to create a new message.
+ */
+export const EAMV27042Schema: GenMessage<EAMV27042> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities, 33);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27040
+ */
+export type EAMV27040 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27040"> & {
+  /**
+   * @generated from field: string eamvt27120 = 1;
+   */
+  eamvt27120: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27040.
+ * Use `create(EAMV27040Schema)` to create a new message.
+ */
+export const EAMV27040Schema: GenMessage<EAMV27040> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities, 34);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27046
+ */
+export type EAMV27046 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27046"> & {
+  /**
+   * @generated from field: google.protobuf.Struct eamvt27143 = 1;
+   */
+  eamvt27143?: JsonObject | undefined;
+
+  /**
+   * @generated from field: google.protobuf.ListValue eamvt27144 = 2;
+   */
+  eamvt27144?: ListValue | undefined;
+
+  /**
+   * @generated from field: string eamvt27145 = 3;
+   */
+  eamvt27145: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27046.
+ * Use `create(EAMV27046Schema)` to create a new message.
+ */
+export const EAMV27046Schema: GenMessage<EAMV27046> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities, 35);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27043
+ */
+export type EAMV27043 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27043"> & {
+  /**
+   * @generated from field: string eamvt27124 = 1;
+   */
+  eamvt27124: string;
+
+  /**
+   * @generated from field: string eamvt27125 = 2;
+   */
+  eamvt27125: string;
+
+  /**
+   * @generated from field: string eamvt27126 = 3;
+   */
+  eamvt27126: string;
+
+  /**
+   * @generated from field: string eamvt27127 = 4;
+   */
+  eamvt27127: string;
+
+  /**
+   * @generated from field: google.protobuf.ListValue eamvt27128 = 5;
+   */
+  eamvt27128?: ListValue | undefined;
+
+  /**
+   * @generated from field: google.protobuf.ListValue eamvt27129 = 6;
+   */
+  eamvt27129?: ListValue | undefined;
+
+  /**
+   * @generated from field: string eamvt27130 = 7;
+   */
+  eamvt27130: string;
+
+  /**
+   * @generated from field: string eamvt27131 = 8;
+   */
+  eamvt27131: string;
+
+  /**
+   * @generated from field: bool eamvt27132 = 9;
+   */
+  eamvt27132: boolean;
+
+  /**
+   * @generated from field: string eamvt27133 = 10;
+   */
+  eamvt27133: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27043.
+ * Use `create(EAMV27043Schema)` to create a new message.
+ */
+export const EAMV27043Schema: GenMessage<EAMV27043> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities, 36);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27044
+ */
+export type EAMV27044 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27044"> & {
+  /**
+   * @generated from field: string eamvt27134 = 1;
+   */
+  eamvt27134: string;
+
+  /**
+   * @generated from field: string eamvt27135 = 2;
+   */
+  eamvt27135: string;
+
+  /**
+   * @generated from field: string eamvt27136 = 3;
+   */
+  eamvt27136: string;
+
+  /**
+   * @generated from field: string eamvt27137 = 4;
+   */
+  eamvt27137: string;
+
+  /**
+   * @generated from field: string eamvt27138 = 5;
+   */
+  eamvt27138: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27044.
+ * Use `create(EAMV27044Schema)` to create a new message.
+ */
+export const EAMV27044Schema: GenMessage<EAMV27044> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities, 37);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27045
+ */
+export type EAMV27045 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27045"> & {
+  /**
+   * @generated from field: string eamvt27139 = 1;
+   */
+  eamvt27139: string;
+
+  /**
+   * @generated from field: string eamvt27140 = 2;
+   */
+  eamvt27140: string;
+
+  /**
+   * @generated from field: string eamvt27141 = 3;
+   */
+  eamvt27141: string;
+
+  /**
+   * @generated from field: bool eamvt27142 = 4;
+   */
+  eamvt27142: boolean;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27045.
+ * Use `create(EAMV27045Schema)` to create a new message.
+ */
+export const EAMV27045Schema: GenMessage<EAMV27045> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities, 38);
 
