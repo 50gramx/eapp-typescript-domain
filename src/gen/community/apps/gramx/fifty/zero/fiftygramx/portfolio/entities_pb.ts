@@ -12,26 +12,26 @@ import type { JsonObject, Message } from "@bufbuild/protobuf";
  * Describes the file community/apps/gramx/fifty/zero/fiftygramx/portfolio/entities.proto.
  */
 export const file_community_apps_gramx_fifty_zero_fiftygramx_portfolio_entities: GenFile = /*@__PURE__*/
-  fileDesc("CkNjb21tdW5pdHkvYXBwcy9ncmFteC9maWZ0eS96ZXJvL2ZpZnR5Z3JhbXgvcG9ydGZvbGlvL2VudGl0aWVzLnByb3RvEjRjb21tdW5pdHkuYXBwcy5ncmFteC5maWZ0eS56ZXJvLmZpZnR5Z3JhbXgucG9ydGZvbGlvIjkKCUVBTVYyNzAwMRINCgVsZXZlbBgBIAEoCRIOCgZwYXJlbnQYAiABKAkSDQoFZ3JhbXgYAyABKAkiRQoJRUFNVjI3MDAyEikKBWl0ZW1zGAEgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRINCgVlcnJvchgCIAEoCSKlAQoJRUFNVjI3MDAzEg0KBWxldmVsGAEgASgJEg0KBXRpdGxlGAIgASgJEg4KBnBhcmVudBgDIAEoCRITCgtkZXNjcmlwdGlvbhgEIAEoCRIQCghlc3RpbWF0ZRgFIAEoCRINCgVncmFteBgGIAEoCRIOCgZ2aXNpb24YByABKAkSDwoHcm9hZG1hcBgIIAEoCRITCgtzcHJpbnRfZ29hbBgJIAEoCSJnCglFQU1WMjcwMDQSCgoCaWQYASABKAkSDQoFbGV2ZWwYAiABKAkSEQoJcGFyZW50X2lkGAMgASgJEg0KBXRpdGxlGAQgASgJEg4KBnN0YXR1cxgFIAEoCRINCgVlcnJvchgGIAEoCSIlCglFQU1WMjcwMDUSCgoCaWQYASABKAkSDAoEcnVucxgCIAEoCSJWCglFQU1WMjcwMDYSJwoGcm9sbHVwGAEgASgLMhcuZ29vZ2xlLnByb3RvYnVmLlN0cnVjdBIRCgl0ZWxsX3VzZXIYAiABKAkSDQoFZXJyb3IYAyABKAkiGgoJRUFNVjI3MDA3Eg0KBXN0b3J5GAEgASgJIiYKCUVBTVYyNzAwOBIMCgRvcGVuGAEgASgIEgsKA3doeRgCIAEoCSIpCglFQU1WMjcwMDkSDAoEZXBpYxgBIAEoCRIOCgZvd25lcnMYAiABKAki8gEKCUVBTVYyNzAxMBIPCgdlcGljX2lkGAEgASgJEg4KBnN0YXR1cxgCIAEoCRIwCgxuZWVkc19vd25lcnMYAyABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEi0KCWNvbW1pdHRlZBgEIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSKwoHdW5vd25lZBgFIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSGQoRYWxyZWFkeV9jb21taXR0ZWQYBiABKAMSDAoEbmV4dBgHIAEoCRINCgVlcnJvchgIIAEoCSIbCglFQU1WMjcwMTESDgoGc3ByaW50GAEgASgJIjoKCUVBTVYyNzAxMhIOCgZzcHJpbnQYASABKAkSDgoGc3RhdHVzGAIgASgJEg0KBWVycm9yGAMgASgJIhcKCUVBTVYyNzAyMBIKCgJpZBgBIAEoCSKCAgoJRUFNVjI3MDIxEiUKBGl0ZW0YASABKAsyFy5nb29nbGUucHJvdG9idWYuU3RydWN0EisKB3BhcmVudHMYAiABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEiwKCGNoaWxkcmVuGAMgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIQCghyZXZpc2lvbhgEIAEoCRIlCgRjb3N0GAUgASgLMhcuZ29vZ2xlLnByb3RvYnVmLlN0cnVjdBIrCgdtb3ZlX3RvGAYgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRINCgVlcnJvchgHIAEoCSKUAQoJRUFNVjI3MDIyEgoKAmlkGAEgASgJEhUKDWJhc2VfcmV2aXNpb24YAiABKAkSDQoFdGl0bGUYAyABKAkSEwoLZGVzY3JpcHRpb24YBCABKAkSEAoIZXN0aW1hdGUYBSABKAkSLgoKYWNjZXB0YW5jZRgGIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUiOgoJRUFNVjI3MDIzEgoKAmlkGAEgASgJEgoKAnRvGAIgASgJEhUKDWJhc2VfcmV2aXNpb24YAyABKAkiPgoJRUFNVjI3MDI0EgoKAmlkGAEgASgJEg4KBnJlYXNvbhgCIAEoCRIVCg1iYXNlX3JldmlzaW9uGAMgASgJIkgKCUVBTVYyNzAyNRIMCgRlcGljGAEgASgJEi0KCXByb3Bvc2FscxgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUiSQoJRUFNVjI3MDI2Ei0KCXByb3Bvc2FscxgBIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSDQoFZXJyb3IYAiABKAkiVgoJRUFNVjI3MDI3Eg0KBXN0b3J5GAEgASgJEhIKCm93bmVyX2tpbmQYAiABKAkSDQoFb3duZXIYAyABKAkSCgoCYnkYBCABKAkSCwoDd2h5GAUgASgJImQKCUVBTVYyNzAyOBIOCgZzcHJpbnQYASABKAkSKgoGb3duZXJzGAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIMCgRvdmVyGAMgASgIEg0KBWVycm9yGAQgASgJIpQBCglFQU1WMjcwMjkSDgoGc3ByaW50GAEgASgJEisKB2NvbHVtbnMYAiABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEigKBHJvd3MYAyABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEhEKCXRlbGxfdXNlchgEIAEoCRINCgVlcnJvchgFIAEoCSKVAQoJRUFNVjI3MDMwEgoKAmlkGAEgASgJEhAKCGN1cnJlbmN5GAIgASgJEg0KBXRvdGFsGAMgASgJEhAKCGNyZWRpdGVkGAQgASgJEgwKBHBhaWQYBSABKAkSLAoIcmVjZWlwdHMYBiABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEg0KBWVycm9yGAcgASgJIi0KCUVBTVYyNzAzMRILCgN3aG8YASABKAkSEwoLd2l0aF9hZ2VudHMYAiABKAhCblpsZ2l0aHViLmNvbS81MGdyYW14L2VhcHAtZ29sYW5nLWRvbWFpbi9jb21tdW5pdHkvYXBwcy9ncmFteC9maWZ0eS96ZXJvL2ZpZnR5Z3JhbXgvcG9ydGZvbGlvL2VudGl0aWVzO2VudGl0aWVzYgZwcm90bzM", [file_google_protobuf_struct]);
+  fileDesc("CkNjb21tdW5pdHkvYXBwcy9ncmFteC9maWZ0eS96ZXJvL2ZpZnR5Z3JhbXgvcG9ydGZvbGlvL2VudGl0aWVzLnByb3RvEjRjb21tdW5pdHkuYXBwcy5ncmFteC5maWZ0eS56ZXJvLmZpZnR5Z3JhbXgucG9ydGZvbGlvIkcKCUVBTVYyNzAwMRISCgplYW12dDI3MDAxGAEgASgJEhIKCmVhbXZ0MjcwMDIYAiABKAkSEgoKZWFtdnQyNzAwMxgDIAEoCSJPCglFQU1WMjcwMDISLgoKZWFtdnQyNzAwNBgBIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSEgoKZWFtdnQyNzAwNRgCIAEoCSK/AQoJRUFNVjI3MDAzEhIKCmVhbXZ0MjcwMDYYASABKAkSEgoKZWFtdnQyNzAwNxgCIAEoCRISCgplYW12dDI3MDA4GAMgASgJEhIKCmVhbXZ0MjcwMDkYBCABKAkSEgoKZWFtdnQyNzAxMBgFIAEoCRISCgplYW12dDI3MDExGAYgASgJEhIKCmVhbXZ0MjcwMTIYByABKAkSEgoKZWFtdnQyNzAxMxgIIAEoCRISCgplYW12dDI3MDE0GAkgASgJIoMBCglFQU1WMjcwMDQSEgoKZWFtdnQyNzAxNRgBIAEoCRISCgplYW12dDI3MDE2GAIgASgJEhIKCmVhbXZ0MjcwMTcYAyABKAkSEgoKZWFtdnQyNzAxOBgEIAEoCRISCgplYW12dDI3MDE5GAUgASgJEhIKCmVhbXZ0MjcwMjAYBiABKAkiMwoJRUFNVjI3MDA1EhIKCmVhbXZ0MjcwMjEYASABKAkSEgoKZWFtdnQyNzAyMhgCIAEoCSJgCglFQU1WMjcwMDYSKwoKZWFtdnQyNzAyMxgBIAEoCzIXLmdvb2dsZS5wcm90b2J1Zi5TdHJ1Y3QSEgoKZWFtdnQyNzAyNBgCIAEoCRISCgplYW12dDI3MDI1GAMgASgJIh8KCUVBTVYyNzAwNxISCgplYW12dDI3MDI2GAEgASgJIjMKCUVBTVYyNzAwOBISCgplYW12dDI3MDI3GAEgASgIEhIKCmVhbXZ0MjcwMjgYAiABKAkiMwoJRUFNVjI3MDA5EhIKCmVhbXZ0MjcwMjkYASABKAkSEgoKZWFtdnQyNzAzMBgCIAEoCSL/AQoJRUFNVjI3MDEwEhIKCmVhbXZ0MjcwMzEYASABKAkSEgoKZWFtdnQyNzAzMhgCIAEoCRIuCgplYW12dDI3MDMzGAMgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDI3MDM0GAQgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDI3MDM1GAUgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRISCgplYW12dDI3MDM2GAYgASgDEhIKCmVhbXZ0MjcwMzcYByABKAkSEgoKZWFtdnQyNzAzOBgIIAEoCSIfCglFQU1WMjcwMTESEgoKZWFtdnQyNzAzORgBIAEoCSJHCglFQU1WMjcwMTISEgoKZWFtdnQyNzA0MBgBIAEoCRISCgplYW12dDI3MDQxGAIgASgJEhIKCmVhbXZ0MjcwNDIYAyABKAkiHwoJRUFNVjI3MDIwEhIKCmVhbXZ0MjcwNDMYASABKAkinQIKCUVBTVYyNzAyMRIrCgplYW12dDI3MDQ0GAEgASgLMhcuZ29vZ2xlLnByb3RvYnVmLlN0cnVjdBIuCgplYW12dDI3MDQ1GAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDI3MDQ2GAMgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRISCgplYW12dDI3MDQ3GAQgASgJEisKCmVhbXZ0MjcwNDgYBSABKAsyFy5nb29nbGUucHJvdG9idWYuU3RydWN0Ei4KCmVhbXZ0MjcwNDkYBiABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEhIKCmVhbXZ0MjcwNTAYByABKAkinwEKCUVBTVYyNzAyMhISCgplYW12dDI3MDUxGAEgASgJEhIKCmVhbXZ0MjcwNTIYAiABKAkSEgoKZWFtdnQyNzA1MxgDIAEoCRISCgplYW12dDI3MDU0GAQgASgJEhIKCmVhbXZ0MjcwNTUYBSABKAkSLgoKZWFtdnQyNzA1NhgGIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUiRwoJRUFNVjI3MDIzEhIKCmVhbXZ0MjcwNTcYASABKAkSEgoKZWFtdnQyNzA1OBgCIAEoCRISCgplYW12dDI3MDU5GAMgASgJIkcKCUVBTVYyNzAyNBISCgplYW12dDI3MDYwGAEgASgJEhIKCmVhbXZ0MjcwNjEYAiABKAkSEgoKZWFtdnQyNzA2MhgDIAEoCSJPCglFQU1WMjcwMjUSEgoKZWFtdnQyNzA2MxgBIAEoCRIuCgplYW12dDI3MDY0GAIgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZSJPCglFQU1WMjcwMjYSLgoKZWFtdnQyNzA2NRgBIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSEgoKZWFtdnQyNzA2NhgCIAEoCSJvCglFQU1WMjcwMjcSEgoKZWFtdnQyNzA2NxgBIAEoCRISCgplYW12dDI3MDY4GAIgASgJEhIKCmVhbXZ0MjcwNjkYAyABKAkSEgoKZWFtdnQyNzA3MBgEIAEoCRISCgplYW12dDI3MDcxGAUgASgJIncKCUVBTVYyNzAyOBISCgplYW12dDI3MDcyGAEgASgJEi4KCmVhbXZ0MjcwNzMYAiABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEhIKCmVhbXZ0MjcwNzQYAyABKAgSEgoKZWFtdnQyNzA3NRgEIAEoCSKnAQoJRUFNVjI3MDI5EhIKCmVhbXZ0MjcwNzYYASABKAkSLgoKZWFtdnQyNzA3NxgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSLgoKZWFtdnQyNzA3OBgDIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSEgoKZWFtdnQyNzA3ORgEIAEoCRISCgplYW12dDI3MDgwGAUgASgJIrMBCglFQU1WMjcwMzASEgoKZWFtdnQyNzA4MRgBIAEoCRISCgplYW12dDI3MDgyGAIgASgJEhIKCmVhbXZ0MjcwODMYAyABKAkSEgoKZWFtdnQyNzA4NBgEIAEoCRISCgplYW12dDI3MDg1GAUgASgJEi4KCmVhbXZ0MjcwODYYBiABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEhIKCmVhbXZ0MjcwODcYByABKAkiMwoJRUFNVjI3MDMxEhIKCmVhbXZ0MjcwODgYASABKAkSEgoKZWFtdnQyNzA4ORgCIAEoCEJuWmxnaXRodWIuY29tLzUwZ3JhbXgvZWFwcC1nb2xhbmctZG9tYWluL2NvbW11bml0eS9hcHBzL2dyYW14L2ZpZnR5L3plcm8vZmlmdHlncmFteC9wb3J0Zm9saW8vZW50aXRpZXM7ZW50aXRpZXNiBnByb3RvMw", [file_google_protobuf_struct]);
 
 /**
  * @generated from message community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27001
  */
 export type EAMV27001 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27001"> & {
   /**
-   * @generated from field: string level = 1;
+   * @generated from field: string eamvt27001 = 1;
    */
-  level: string;
+  eamvt27001: string;
 
   /**
-   * @generated from field: string parent = 2;
+   * @generated from field: string eamvt27002 = 2;
    */
-  parent: string;
+  eamvt27002: string;
 
   /**
-   * @generated from field: string gramx = 3;
+   * @generated from field: string eamvt27003 = 3;
    */
-  gramx: string;
+  eamvt27003: string;
 };
 
 /**
@@ -46,14 +46,14 @@ export const EAMV27001Schema: GenMessage<EAMV27001> = /*@__PURE__*/
  */
 export type EAMV27002 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27002"> & {
   /**
-   * @generated from field: google.protobuf.ListValue items = 1;
+   * @generated from field: google.protobuf.ListValue eamvt27004 = 1;
    */
-  items?: ListValue | undefined;
+  eamvt27004?: ListValue | undefined;
 
   /**
-   * @generated from field: string error = 2;
+   * @generated from field: string eamvt27005 = 2;
    */
-  error: string;
+  eamvt27005: string;
 };
 
 /**
@@ -68,49 +68,49 @@ export const EAMV27002Schema: GenMessage<EAMV27002> = /*@__PURE__*/
  */
 export type EAMV27003 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27003"> & {
   /**
-   * @generated from field: string level = 1;
+   * @generated from field: string eamvt27006 = 1;
    */
-  level: string;
+  eamvt27006: string;
 
   /**
-   * @generated from field: string title = 2;
+   * @generated from field: string eamvt27007 = 2;
    */
-  title: string;
+  eamvt27007: string;
 
   /**
-   * @generated from field: string parent = 3;
+   * @generated from field: string eamvt27008 = 3;
    */
-  parent: string;
+  eamvt27008: string;
 
   /**
-   * @generated from field: string description = 4;
+   * @generated from field: string eamvt27009 = 4;
    */
-  description: string;
+  eamvt27009: string;
 
   /**
-   * @generated from field: string estimate = 5;
+   * @generated from field: string eamvt27010 = 5;
    */
-  estimate: string;
+  eamvt27010: string;
 
   /**
-   * @generated from field: string gramx = 6;
+   * @generated from field: string eamvt27011 = 6;
    */
-  gramx: string;
+  eamvt27011: string;
 
   /**
-   * @generated from field: string vision = 7;
+   * @generated from field: string eamvt27012 = 7;
    */
-  vision: string;
+  eamvt27012: string;
 
   /**
-   * @generated from field: string roadmap = 8;
+   * @generated from field: string eamvt27013 = 8;
    */
-  roadmap: string;
+  eamvt27013: string;
 
   /**
-   * @generated from field: string sprint_goal = 9;
+   * @generated from field: string eamvt27014 = 9;
    */
-  sprintGoal: string;
+  eamvt27014: string;
 };
 
 /**
@@ -125,34 +125,34 @@ export const EAMV27003Schema: GenMessage<EAMV27003> = /*@__PURE__*/
  */
 export type EAMV27004 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27004"> & {
   /**
-   * @generated from field: string id = 1;
+   * @generated from field: string eamvt27015 = 1;
    */
-  id: string;
+  eamvt27015: string;
 
   /**
-   * @generated from field: string level = 2;
+   * @generated from field: string eamvt27016 = 2;
    */
-  level: string;
+  eamvt27016: string;
 
   /**
-   * @generated from field: string parent_id = 3;
+   * @generated from field: string eamvt27017 = 3;
    */
-  parentId: string;
+  eamvt27017: string;
 
   /**
-   * @generated from field: string title = 4;
+   * @generated from field: string eamvt27018 = 4;
    */
-  title: string;
+  eamvt27018: string;
 
   /**
-   * @generated from field: string status = 5;
+   * @generated from field: string eamvt27019 = 5;
    */
-  status: string;
+  eamvt27019: string;
 
   /**
-   * @generated from field: string error = 6;
+   * @generated from field: string eamvt27020 = 6;
    */
-  error: string;
+  eamvt27020: string;
 };
 
 /**
@@ -167,14 +167,14 @@ export const EAMV27004Schema: GenMessage<EAMV27004> = /*@__PURE__*/
  */
 export type EAMV27005 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27005"> & {
   /**
-   * @generated from field: string id = 1;
+   * @generated from field: string eamvt27021 = 1;
    */
-  id: string;
+  eamvt27021: string;
 
   /**
-   * @generated from field: string runs = 2;
+   * @generated from field: string eamvt27022 = 2;
    */
-  runs: string;
+  eamvt27022: string;
 };
 
 /**
@@ -189,19 +189,19 @@ export const EAMV27005Schema: GenMessage<EAMV27005> = /*@__PURE__*/
  */
 export type EAMV27006 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27006"> & {
   /**
-   * @generated from field: google.protobuf.Struct rollup = 1;
+   * @generated from field: google.protobuf.Struct eamvt27023 = 1;
    */
-  rollup?: JsonObject | undefined;
+  eamvt27023?: JsonObject | undefined;
 
   /**
-   * @generated from field: string tell_user = 2;
+   * @generated from field: string eamvt27024 = 2;
    */
-  tellUser: string;
+  eamvt27024: string;
 
   /**
-   * @generated from field: string error = 3;
+   * @generated from field: string eamvt27025 = 3;
    */
-  error: string;
+  eamvt27025: string;
 };
 
 /**
@@ -216,9 +216,9 @@ export const EAMV27006Schema: GenMessage<EAMV27006> = /*@__PURE__*/
  */
 export type EAMV27007 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27007"> & {
   /**
-   * @generated from field: string story = 1;
+   * @generated from field: string eamvt27026 = 1;
    */
-  story: string;
+  eamvt27026: string;
 };
 
 /**
@@ -233,14 +233,14 @@ export const EAMV27007Schema: GenMessage<EAMV27007> = /*@__PURE__*/
  */
 export type EAMV27008 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27008"> & {
   /**
-   * @generated from field: bool open = 1;
+   * @generated from field: bool eamvt27027 = 1;
    */
-  open: boolean;
+  eamvt27027: boolean;
 
   /**
-   * @generated from field: string why = 2;
+   * @generated from field: string eamvt27028 = 2;
    */
-  why: string;
+  eamvt27028: string;
 };
 
 /**
@@ -255,14 +255,14 @@ export const EAMV27008Schema: GenMessage<EAMV27008> = /*@__PURE__*/
  */
 export type EAMV27009 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27009"> & {
   /**
-   * @generated from field: string epic = 1;
+   * @generated from field: string eamvt27029 = 1;
    */
-  epic: string;
+  eamvt27029: string;
 
   /**
-   * @generated from field: string owners = 2;
+   * @generated from field: string eamvt27030 = 2;
    */
-  owners: string;
+  eamvt27030: string;
 };
 
 /**
@@ -277,44 +277,44 @@ export const EAMV27009Schema: GenMessage<EAMV27009> = /*@__PURE__*/
  */
 export type EAMV27010 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27010"> & {
   /**
-   * @generated from field: string epic_id = 1;
+   * @generated from field: string eamvt27031 = 1;
    */
-  epicId: string;
+  eamvt27031: string;
 
   /**
-   * @generated from field: string status = 2;
+   * @generated from field: string eamvt27032 = 2;
    */
-  status: string;
+  eamvt27032: string;
 
   /**
-   * @generated from field: google.protobuf.ListValue needs_owners = 3;
+   * @generated from field: google.protobuf.ListValue eamvt27033 = 3;
    */
-  needsOwners?: ListValue | undefined;
+  eamvt27033?: ListValue | undefined;
 
   /**
-   * @generated from field: google.protobuf.ListValue committed = 4;
+   * @generated from field: google.protobuf.ListValue eamvt27034 = 4;
    */
-  committed?: ListValue | undefined;
+  eamvt27034?: ListValue | undefined;
 
   /**
-   * @generated from field: google.protobuf.ListValue unowned = 5;
+   * @generated from field: google.protobuf.ListValue eamvt27035 = 5;
    */
-  unowned?: ListValue | undefined;
+  eamvt27035?: ListValue | undefined;
 
   /**
-   * @generated from field: int64 already_committed = 6;
+   * @generated from field: int64 eamvt27036 = 6;
    */
-  alreadyCommitted: bigint;
+  eamvt27036: bigint;
 
   /**
-   * @generated from field: string next = 7;
+   * @generated from field: string eamvt27037 = 7;
    */
-  next: string;
+  eamvt27037: string;
 
   /**
-   * @generated from field: string error = 8;
+   * @generated from field: string eamvt27038 = 8;
    */
-  error: string;
+  eamvt27038: string;
 };
 
 /**
@@ -329,9 +329,9 @@ export const EAMV27010Schema: GenMessage<EAMV27010> = /*@__PURE__*/
  */
 export type EAMV27011 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27011"> & {
   /**
-   * @generated from field: string sprint = 1;
+   * @generated from field: string eamvt27039 = 1;
    */
-  sprint: string;
+  eamvt27039: string;
 };
 
 /**
@@ -346,19 +346,19 @@ export const EAMV27011Schema: GenMessage<EAMV27011> = /*@__PURE__*/
  */
 export type EAMV27012 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27012"> & {
   /**
-   * @generated from field: string sprint = 1;
+   * @generated from field: string eamvt27040 = 1;
    */
-  sprint: string;
+  eamvt27040: string;
 
   /**
-   * @generated from field: string status = 2;
+   * @generated from field: string eamvt27041 = 2;
    */
-  status: string;
+  eamvt27041: string;
 
   /**
-   * @generated from field: string error = 3;
+   * @generated from field: string eamvt27042 = 3;
    */
-  error: string;
+  eamvt27042: string;
 };
 
 /**
@@ -373,9 +373,9 @@ export const EAMV27012Schema: GenMessage<EAMV27012> = /*@__PURE__*/
  */
 export type EAMV27020 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27020"> & {
   /**
-   * @generated from field: string id = 1;
+   * @generated from field: string eamvt27043 = 1;
    */
-  id: string;
+  eamvt27043: string;
 };
 
 /**
@@ -390,39 +390,39 @@ export const EAMV27020Schema: GenMessage<EAMV27020> = /*@__PURE__*/
  */
 export type EAMV27021 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27021"> & {
   /**
-   * @generated from field: google.protobuf.Struct item = 1;
+   * @generated from field: google.protobuf.Struct eamvt27044 = 1;
    */
-  item?: JsonObject | undefined;
+  eamvt27044?: JsonObject | undefined;
 
   /**
-   * @generated from field: google.protobuf.ListValue parents = 2;
+   * @generated from field: google.protobuf.ListValue eamvt27045 = 2;
    */
-  parents?: ListValue | undefined;
+  eamvt27045?: ListValue | undefined;
 
   /**
-   * @generated from field: google.protobuf.ListValue children = 3;
+   * @generated from field: google.protobuf.ListValue eamvt27046 = 3;
    */
-  children?: ListValue | undefined;
+  eamvt27046?: ListValue | undefined;
 
   /**
-   * @generated from field: string revision = 4;
+   * @generated from field: string eamvt27047 = 4;
    */
-  revision: string;
+  eamvt27047: string;
 
   /**
-   * @generated from field: google.protobuf.Struct cost = 5;
+   * @generated from field: google.protobuf.Struct eamvt27048 = 5;
    */
-  cost?: JsonObject | undefined;
+  eamvt27048?: JsonObject | undefined;
 
   /**
-   * @generated from field: google.protobuf.ListValue move_to = 6;
+   * @generated from field: google.protobuf.ListValue eamvt27049 = 6;
    */
-  moveTo?: ListValue | undefined;
+  eamvt27049?: ListValue | undefined;
 
   /**
-   * @generated from field: string error = 7;
+   * @generated from field: string eamvt27050 = 7;
    */
-  error: string;
+  eamvt27050: string;
 };
 
 /**
@@ -437,34 +437,34 @@ export const EAMV27021Schema: GenMessage<EAMV27021> = /*@__PURE__*/
  */
 export type EAMV27022 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27022"> & {
   /**
-   * @generated from field: string id = 1;
+   * @generated from field: string eamvt27051 = 1;
    */
-  id: string;
+  eamvt27051: string;
 
   /**
-   * @generated from field: string base_revision = 2;
+   * @generated from field: string eamvt27052 = 2;
    */
-  baseRevision: string;
+  eamvt27052: string;
 
   /**
-   * @generated from field: string title = 3;
+   * @generated from field: string eamvt27053 = 3;
    */
-  title: string;
+  eamvt27053: string;
 
   /**
-   * @generated from field: string description = 4;
+   * @generated from field: string eamvt27054 = 4;
    */
-  description: string;
+  eamvt27054: string;
 
   /**
-   * @generated from field: string estimate = 5;
+   * @generated from field: string eamvt27055 = 5;
    */
-  estimate: string;
+  eamvt27055: string;
 
   /**
-   * @generated from field: google.protobuf.ListValue acceptance = 6;
+   * @generated from field: google.protobuf.ListValue eamvt27056 = 6;
    */
-  acceptance?: ListValue | undefined;
+  eamvt27056?: ListValue | undefined;
 };
 
 /**
@@ -479,19 +479,19 @@ export const EAMV27022Schema: GenMessage<EAMV27022> = /*@__PURE__*/
  */
 export type EAMV27023 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27023"> & {
   /**
-   * @generated from field: string id = 1;
+   * @generated from field: string eamvt27057 = 1;
    */
-  id: string;
+  eamvt27057: string;
 
   /**
-   * @generated from field: string to = 2;
+   * @generated from field: string eamvt27058 = 2;
    */
-  to: string;
+  eamvt27058: string;
 
   /**
-   * @generated from field: string base_revision = 3;
+   * @generated from field: string eamvt27059 = 3;
    */
-  baseRevision: string;
+  eamvt27059: string;
 };
 
 /**
@@ -506,19 +506,19 @@ export const EAMV27023Schema: GenMessage<EAMV27023> = /*@__PURE__*/
  */
 export type EAMV27024 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27024"> & {
   /**
-   * @generated from field: string id = 1;
+   * @generated from field: string eamvt27060 = 1;
    */
-  id: string;
+  eamvt27060: string;
 
   /**
-   * @generated from field: string reason = 2;
+   * @generated from field: string eamvt27061 = 2;
    */
-  reason: string;
+  eamvt27061: string;
 
   /**
-   * @generated from field: string base_revision = 3;
+   * @generated from field: string eamvt27062 = 3;
    */
-  baseRevision: string;
+  eamvt27062: string;
 };
 
 /**
@@ -533,14 +533,14 @@ export const EAMV27024Schema: GenMessage<EAMV27024> = /*@__PURE__*/
  */
 export type EAMV27025 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27025"> & {
   /**
-   * @generated from field: string epic = 1;
+   * @generated from field: string eamvt27063 = 1;
    */
-  epic: string;
+  eamvt27063: string;
 
   /**
-   * @generated from field: google.protobuf.ListValue proposals = 2;
+   * @generated from field: google.protobuf.ListValue eamvt27064 = 2;
    */
-  proposals?: ListValue | undefined;
+  eamvt27064?: ListValue | undefined;
 };
 
 /**
@@ -555,14 +555,14 @@ export const EAMV27025Schema: GenMessage<EAMV27025> = /*@__PURE__*/
  */
 export type EAMV27026 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27026"> & {
   /**
-   * @generated from field: google.protobuf.ListValue proposals = 1;
+   * @generated from field: google.protobuf.ListValue eamvt27065 = 1;
    */
-  proposals?: ListValue | undefined;
+  eamvt27065?: ListValue | undefined;
 
   /**
-   * @generated from field: string error = 2;
+   * @generated from field: string eamvt27066 = 2;
    */
-  error: string;
+  eamvt27066: string;
 };
 
 /**
@@ -577,29 +577,29 @@ export const EAMV27026Schema: GenMessage<EAMV27026> = /*@__PURE__*/
  */
 export type EAMV27027 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27027"> & {
   /**
-   * @generated from field: string story = 1;
+   * @generated from field: string eamvt27067 = 1;
    */
-  story: string;
+  eamvt27067: string;
 
   /**
-   * @generated from field: string owner_kind = 2;
+   * @generated from field: string eamvt27068 = 2;
    */
-  ownerKind: string;
+  eamvt27068: string;
 
   /**
-   * @generated from field: string owner = 3;
+   * @generated from field: string eamvt27069 = 3;
    */
-  owner: string;
+  eamvt27069: string;
 
   /**
-   * @generated from field: string by = 4;
+   * @generated from field: string eamvt27070 = 4;
    */
-  by: string;
+  eamvt27070: string;
 
   /**
-   * @generated from field: string why = 5;
+   * @generated from field: string eamvt27071 = 5;
    */
-  why: string;
+  eamvt27071: string;
 };
 
 /**
@@ -614,24 +614,24 @@ export const EAMV27027Schema: GenMessage<EAMV27027> = /*@__PURE__*/
  */
 export type EAMV27028 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27028"> & {
   /**
-   * @generated from field: string sprint = 1;
+   * @generated from field: string eamvt27072 = 1;
    */
-  sprint: string;
+  eamvt27072: string;
 
   /**
-   * @generated from field: google.protobuf.ListValue owners = 2;
+   * @generated from field: google.protobuf.ListValue eamvt27073 = 2;
    */
-  owners?: ListValue | undefined;
+  eamvt27073?: ListValue | undefined;
 
   /**
-   * @generated from field: bool over = 3;
+   * @generated from field: bool eamvt27074 = 3;
    */
-  over: boolean;
+  eamvt27074: boolean;
 
   /**
-   * @generated from field: string error = 4;
+   * @generated from field: string eamvt27075 = 4;
    */
-  error: string;
+  eamvt27075: string;
 };
 
 /**
@@ -646,29 +646,29 @@ export const EAMV27028Schema: GenMessage<EAMV27028> = /*@__PURE__*/
  */
 export type EAMV27029 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27029"> & {
   /**
-   * @generated from field: string sprint = 1;
+   * @generated from field: string eamvt27076 = 1;
    */
-  sprint: string;
+  eamvt27076: string;
 
   /**
-   * @generated from field: google.protobuf.ListValue columns = 2;
+   * @generated from field: google.protobuf.ListValue eamvt27077 = 2;
    */
-  columns?: ListValue | undefined;
+  eamvt27077?: ListValue | undefined;
 
   /**
-   * @generated from field: google.protobuf.ListValue rows = 3;
+   * @generated from field: google.protobuf.ListValue eamvt27078 = 3;
    */
-  rows?: ListValue | undefined;
+  eamvt27078?: ListValue | undefined;
 
   /**
-   * @generated from field: string tell_user = 4;
+   * @generated from field: string eamvt27079 = 4;
    */
-  tellUser: string;
+  eamvt27079: string;
 
   /**
-   * @generated from field: string error = 5;
+   * @generated from field: string eamvt27080 = 5;
    */
-  error: string;
+  eamvt27080: string;
 };
 
 /**
@@ -683,39 +683,39 @@ export const EAMV27029Schema: GenMessage<EAMV27029> = /*@__PURE__*/
  */
 export type EAMV27030 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27030"> & {
   /**
-   * @generated from field: string id = 1;
+   * @generated from field: string eamvt27081 = 1;
    */
-  id: string;
+  eamvt27081: string;
 
   /**
-   * @generated from field: string currency = 2;
+   * @generated from field: string eamvt27082 = 2;
    */
-  currency: string;
+  eamvt27082: string;
 
   /**
-   * @generated from field: string total = 3;
+   * @generated from field: string eamvt27083 = 3;
    */
-  total: string;
+  eamvt27083: string;
 
   /**
-   * @generated from field: string credited = 4;
+   * @generated from field: string eamvt27084 = 4;
    */
-  credited: string;
+  eamvt27084: string;
 
   /**
-   * @generated from field: string paid = 5;
+   * @generated from field: string eamvt27085 = 5;
    */
-  paid: string;
+  eamvt27085: string;
 
   /**
-   * @generated from field: google.protobuf.ListValue receipts = 6;
+   * @generated from field: google.protobuf.ListValue eamvt27086 = 6;
    */
-  receipts?: ListValue | undefined;
+  eamvt27086?: ListValue | undefined;
 
   /**
-   * @generated from field: string error = 7;
+   * @generated from field: string eamvt27087 = 7;
    */
-  error: string;
+  eamvt27087: string;
 };
 
 /**
@@ -730,14 +730,14 @@ export const EAMV27030Schema: GenMessage<EAMV27030> = /*@__PURE__*/
  */
 export type EAMV27031 = Message<"community.apps.gramx.fifty.zero.fiftygramx.portfolio.EAMV27031"> & {
   /**
-   * @generated from field: string who = 1;
+   * @generated from field: string eamvt27088 = 1;
    */
-  who: string;
+  eamvt27088: string;
 
   /**
-   * @generated from field: bool with_agents = 2;
+   * @generated from field: bool eamvt27089 = 2;
    */
-  withAgents: boolean;
+  eamvt27089: boolean;
 };
 
 /**
