@@ -17,6 +17,7 @@ export * from "./clients/epn_epn_wallet.js";
 export * from "./clients/ethos_mesh_demo.js";
 export * from "./clients/fiftygramx_identity.js";
 export * from "./clients/fiftygramx_portfolio.js";
+export * from "./clients/fiftygramx_sites.js";
 export * as EpnEpnAgentChatEAMV6002Service from "./gen/community/apps/gramx/fifty/zero/epn/epn_agent_chat/EAMV6002_service_pb.js";
 export * as EpnEpnAgentChatEAMV6008Service from "./gen/community/apps/gramx/fifty/zero/epn/epn_agent_chat/EAMV6008_service_pb.js";
 export * as EpnEpnAgentChatEAMV6010Service from "./gen/community/apps/gramx/fifty/zero/epn/epn_agent_chat/EAMV6010_service_pb.js";
@@ -100,6 +101,10 @@ export * as FiftygramxPortfolioEAMV27036Service from "./gen/community/apps/gramx
 export * as FiftygramxPortfolioEAMV27039Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/EAMV27039_service_pb.js";
 export * as FiftygramxPortfolioEAMV27042Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/EAMV27042_service_pb.js";
 export * as FiftygramxPortfolioEAMV27046Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/EAMV27046_service_pb.js";
+export * as FiftygramxPortfolioEAMV27049Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/EAMV27049_service_pb.js";
+export * as FiftygramxPortfolioEAMV27051Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/EAMV27051_service_pb.js";
+export * as FiftygramxPortfolioEAMV27055Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/EAMV27055_service_pb.js";
+export * as FiftygramxPortfolioEAMV27057Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/EAMV27057_service_pb.js";
 export * as FiftygramxPortfolioEntities from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/entities_pb.js";
 export * as FiftygramxSitesEAMV9006Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/sites/EAMV9006_service_pb.js";
 export * as FiftygramxSitesEAMV9008Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/sites/EAMV9008_service_pb.js";
