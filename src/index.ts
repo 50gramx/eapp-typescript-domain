@@ -16,6 +16,7 @@ export * from "./clients/epn_epn_settings.js";
 export * from "./clients/epn_epn_wallet.js";
 export * from "./clients/ethos_mesh_demo.js";
 export * from "./clients/fiftygramx_calendar.js";
+export * from "./clients/fiftygramx_elastic.js";
 export * from "./clients/fiftygramx_identity.js";
 export * from "./clients/fiftygramx_portfolio.js";
 export * from "./clients/fiftygramx_sites.js";
@@ -84,6 +85,10 @@ export * as FiftygramxCalendarEAMV62014Service from "./gen/community/apps/gramx/
 export * as FiftygramxCalendarEAMV62016Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/calendar/EAMV62016_service_pb.js";
 export * as FiftygramxCalendarEAMV62018Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/calendar/EAMV62018_service_pb.js";
 export * as FiftygramxCalendarEntities from "./gen/community/apps/gramx/fifty/zero/fiftygramx/calendar/entities_pb.js";
+export * as FiftygramxElasticEAMV72002Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/elastic/EAMV72002_service_pb.js";
+export * as FiftygramxElasticEAMV72004Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/elastic/EAMV72004_service_pb.js";
+export * as FiftygramxElasticEAMV72006Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/elastic/EAMV72006_service_pb.js";
+export * as FiftygramxElasticEntities from "./gen/community/apps/gramx/fifty/zero/fiftygramx/elastic/entities_pb.js";
 export * as FiftygramxIdentityEAMV31002Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/identity/EAMV31002_service_pb.js";
 export * as FiftygramxIdentityEAMV31004Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/identity/EAMV31004_service_pb.js";
 export * as FiftygramxIdentityEAMV31006Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/identity/EAMV31006_service_pb.js";
