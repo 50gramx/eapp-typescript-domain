@@ -12,7 +12,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file community/apps/gramx/fifty/zero/epn/epn_agent_chat/entities.proto.
  */
 export const file_community_apps_gramx_fifty_zero_epn_epn_agent_chat_entities: GenFile = /*@__PURE__*/
-  fileDesc("CkFjb21tdW5pdHkvYXBwcy9ncmFteC9maWZ0eS96ZXJvL2Vwbi9lcG5fYWdlbnRfY2hhdC9lbnRpdGllcy5wcm90bxIyY29tbXVuaXR5LmFwcHMuZ3JhbXguZmlmdHkuemVyby5lcG4uZXBuX2FnZW50X2NoYXQiVgoIRUFNVjYwMDESEQoJZWFtdnQ2MDAxGAEgASgJEhEKCWVhbXZ0NjAwMhgCIAEoCRIRCgllYW12dDYwMDMYAyABKAkSEQoJZWFtdnQ2MDQ1GAQgASgJIuwDCghFQU1WNjAwMhIRCgllYW12dDYwMDQYASABKAkSEQoJZWFtdnQ2MDA4GAIgASgJEhEKCWVhbXZ0NjAwORgDIAEoCBIRCgllYW12dDYwMTAYBCABKAkSEQoJZWFtdnQ2MDExGAUgASgJEhEKCWVhbXZ0NjAxMhgGIAEoCRItCgllYW12dDYwMTMYByABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEi0KCWVhbXZ0NjAxNBgIIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSLQoJZWFtdnQ2MDE1GAkgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIRCgllYW12dDYwMTYYCiABKAkSEQoJZWFtdnQ2MDE3GAsgASgJEhEKCWVhbXZ0NjAxOBgMIAEoCRIRCgllYW12dDYwMTkYDSABKAkSEQoJZWFtdnQ2MDIwGA4gASgJEhEKCWVhbXZ0NjAyMRgPIAEoCRItCgllYW12dDYwMjIYECABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEi0KCWVhbXZ0NjAyMxgRIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSEQoJZWFtdnQ2MDI0GBIgASgJIh0KCEVBTVY2MDA3EhEKCWVhbXZ0NjAzMBgBIAEoCSKFAQoIRUFNVjYwMDgSEQoJZWFtdnQ2MDMxGAEgASgJEhEKCWVhbXZ0NjAzMhgCIAEoCRItCgllYW12dDYwMzMYAyABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEhEKCWVhbXZ0NjAzNBgEIAEoCBIRCgllYW12dDYwMzUYBSABKAkiHQoIRUFNVjYwMDkSEQoJZWFtdnQ2MDM2GAEgASgJIjkKCEVBTVY2MDEwEi0KCWVhbXZ0NjAzNxgBIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUiHQoIRUFNVjYwMTESEQoJZWFtdnQ2MDM4GAEgASgJIl8KCEVBTVY2MDEyEhEKCWVhbXZ0NjAzORgBIAEoCRItCgllYW12dDYwNDAYAiABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEhEKCWVhbXZ0NjA0MRgDIAEoCSIdCghFQU1WNjAxMxIRCgllYW12dDYwNDIYASABKAkiTAoIRUFNVjYwMTQSLQoJZWFtdnQ2MDQzGAEgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIRCgllYW12dDYwNDQYAiABKAlCbFpqZ2l0aHViLmNvbS81MGdyYW14L2VhcHAtZ29sYW5nLWRvbWFpbi9jb21tdW5pdHkvYXBwcy9ncmFteC9maWZ0eS96ZXJvL2Vwbi9lcG5fYWdlbnRfY2hhdC9lbnRpdGllcztlbnRpdGllc2IGcHJvdG8z", [file_google_protobuf_struct]);
+  fileDesc("CkFjb21tdW5pdHkvYXBwcy9ncmFteC9maWZ0eS96ZXJvL2Vwbi9lcG5fYWdlbnRfY2hhdC9lbnRpdGllcy5wcm90bxIyY29tbXVuaXR5LmFwcHMuZ3JhbXguZmlmdHkuemVyby5lcG4uZXBuX2FnZW50X2NoYXQiVgoIRUFNVjYwMDESEQoJZWFtdnQ2MDAxGAEgASgJEhEKCWVhbXZ0NjAwMhgCIAEoCRIRCgllYW12dDYwMDMYAyABKAkSEQoJZWFtdnQ2MDQ1GAQgASgJIuwDCghFQU1WNjAwMhIRCgllYW12dDYwMDQYASABKAkSEQoJZWFtdnQ2MDA4GAIgASgJEhEKCWVhbXZ0NjAwORgDIAEoCBIRCgllYW12dDYwMTAYBCABKAkSEQoJZWFtdnQ2MDExGAUgASgJEhEKCWVhbXZ0NjAxMhgGIAEoCRItCgllYW12dDYwMTMYByABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEi0KCWVhbXZ0NjAxNBgIIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSLQoJZWFtdnQ2MDE1GAkgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIRCgllYW12dDYwMTYYCiABKAkSEQoJZWFtdnQ2MDE3GAsgASgJEhEKCWVhbXZ0NjAxOBgMIAEoCRIRCgllYW12dDYwMTkYDSABKAkSEQoJZWFtdnQ2MDIwGA4gASgJEhEKCWVhbXZ0NjAyMRgPIAEoCRItCgllYW12dDYwMjIYECABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEi0KCWVhbXZ0NjAyMxgRIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSEQoJZWFtdnQ2MDI0GBIgASgJIh0KCEVBTVY2MDA3EhEKCWVhbXZ0NjAzMBgBIAEoCSKFAQoIRUFNVjYwMDgSEQoJZWFtdnQ2MDMxGAEgASgJEhEKCWVhbXZ0NjAzMhgCIAEoCRItCgllYW12dDYwMzMYAyABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEhEKCWVhbXZ0NjAzNBgEIAEoCBIRCgllYW12dDYwMzUYBSABKAkiHQoIRUFNVjYwMDkSEQoJZWFtdnQ2MDM2GAEgASgJIjkKCEVBTVY2MDEwEi0KCWVhbXZ0NjAzNxgBIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUiHQoIRUFNVjYwMTESEQoJZWFtdnQ2MDM4GAEgASgJIl8KCEVBTVY2MDEyEhEKCWVhbXZ0NjAzORgBIAEoCRItCgllYW12dDYwNDAYAiABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEhEKCWVhbXZ0NjA0MRgDIAEoCSIdCghFQU1WNjAxMxIRCgllYW12dDYwNDIYASABKAkiTAoIRUFNVjYwMTQSLQoJZWFtdnQ2MDQzGAEgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIRCgllYW12dDYwNDQYAiABKAkiMAoIRUFNVjYwMTUSEQoJZWFtdnQ2MDQ2GAEgASgJEhEKCWVhbXZ0NjA0NxgCIAEoCSKFAQoIRUFNVjYwMTYSEQoJZWFtdnQ2MDQ4GAEgASgJEhEKCWVhbXZ0NjA0ORgCIAEoCRItCgllYW12dDYwNTAYAyABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEhEKCWVhbXZ0NjA1MRgEIAEoCRIRCgllYW12dDYwNTIYBSABKAlCbFpqZ2l0aHViLmNvbS81MGdyYW14L2VhcHAtZ29sYW5nLWRvbWFpbi9jb21tdW5pdHkvYXBwcy9ncmFteC9maWZ0eS96ZXJvL2Vwbi9lcG5fYWdlbnRfY2hhdC9lbnRpdGllcztlbnRpdGllc2IGcHJvdG8z", [file_google_protobuf_struct]);
 
 /**
  * @generated from message community.apps.gramx.fifty.zero.epn.epn_agent_chat.EAMV6001
@@ -318,4 +318,63 @@ export type EAMV6014 = Message<"community.apps.gramx.fifty.zero.epn.epn_agent_ch
  */
 export const EAMV6014Schema: GenMessage<EAMV6014> = /*@__PURE__*/
   messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_agent_chat_entities, 9);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.epn.epn_agent_chat.EAMV6015
+ */
+export type EAMV6015 = Message<"community.apps.gramx.fifty.zero.epn.epn_agent_chat.EAMV6015"> & {
+  /**
+   * @generated from field: string eamvt6046 = 1;
+   */
+  eamvt6046: string;
+
+  /**
+   * @generated from field: string eamvt6047 = 2;
+   */
+  eamvt6047: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.epn.epn_agent_chat.EAMV6015.
+ * Use `create(EAMV6015Schema)` to create a new message.
+ */
+export const EAMV6015Schema: GenMessage<EAMV6015> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_agent_chat_entities, 10);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.epn.epn_agent_chat.EAMV6016
+ */
+export type EAMV6016 = Message<"community.apps.gramx.fifty.zero.epn.epn_agent_chat.EAMV6016"> & {
+  /**
+   * @generated from field: string eamvt6048 = 1;
+   */
+  eamvt6048: string;
+
+  /**
+   * @generated from field: string eamvt6049 = 2;
+   */
+  eamvt6049: string;
+
+  /**
+   * @generated from field: google.protobuf.ListValue eamvt6050 = 3;
+   */
+  eamvt6050?: ListValue | undefined;
+
+  /**
+   * @generated from field: string eamvt6051 = 4;
+   */
+  eamvt6051: string;
+
+  /**
+   * @generated from field: string eamvt6052 = 5;
+   */
+  eamvt6052: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.epn.epn_agent_chat.EAMV6016.
+ * Use `create(EAMV6016Schema)` to create a new message.
+ */
+export const EAMV6016Schema: GenMessage<EAMV6016> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_agent_chat_entities, 11);
 

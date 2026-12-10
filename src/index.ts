@@ -24,6 +24,7 @@ export * as EpnEpnAgentChatEAMV6008Service from "./gen/community/apps/gramx/fift
 export * as EpnEpnAgentChatEAMV6010Service from "./gen/community/apps/gramx/fifty/zero/epn/epn_agent_chat/EAMV6010_service_pb.js";
 export * as EpnEpnAgentChatEAMV6012Service from "./gen/community/apps/gramx/fifty/zero/epn/epn_agent_chat/EAMV6012_service_pb.js";
 export * as EpnEpnAgentChatEAMV6014Service from "./gen/community/apps/gramx/fifty/zero/epn/epn_agent_chat/EAMV6014_service_pb.js";
+export * as EpnEpnAgentChatEAMV6016Service from "./gen/community/apps/gramx/fifty/zero/epn/epn_agent_chat/EAMV6016_service_pb.js";
 export * as EpnEpnAgentChatEntities from "./gen/community/apps/gramx/fifty/zero/epn/epn_agent_chat/entities_pb.js";
 export * as EpnEpnCircleEAMV15002Service from "./gen/community/apps/gramx/fifty/zero/epn/epn_circle/EAMV15002_service_pb.js";
 export * as EpnEpnCircleEAMV15004Service from "./gen/community/apps/gramx/fifty/zero/epn/epn_circle/EAMV15004_service_pb.js";
