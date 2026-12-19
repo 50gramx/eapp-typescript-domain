@@ -12,7 +12,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file community/apps/gramx/fifty/zero/fiftygramx/identity/entities.proto.
  */
 export const file_community_apps_gramx_fifty_zero_fiftygramx_identity_entities: GenFile = /*@__PURE__*/
-  fileDesc("CkJjb21tdW5pdHkvYXBwcy9ncmFteC9maWZ0eS96ZXJvL2ZpZnR5Z3JhbXgvaWRlbnRpdHkvZW50aXRpZXMucHJvdG8SM2NvbW11bml0eS5hcHBzLmdyYW14LmZpZnR5Lnplcm8uZmlmdHlncmFteC5pZGVudGl0eSIfCglFQU1WMzEwMDESEgoKZWFtdnQzMTAwMRgBIAEoCSJHCglFQU1WMzEwMDISEgoKZWFtdnQzMTAwMhgBIAEoCRISCgplYW12dDMxMDAzGAIgASgJEhIKCmVhbXZ0MzEwMDQYAyABKAkiRwoJRUFNVjMxMDAzEhIKCmVhbXZ0MzEwMDUYASABKAkSEgoKZWFtdnQzMTAwNhgCIAEoCRISCgplYW12dDMxMDA3GAMgASgJIjMKCUVBTVYzMTAwNBISCgplYW12dDMxMDA4GAEgASgJEhIKCmVhbXZ0MzEwMDkYAiABKAkiHwoJRUFNVjMxMDA1EhIKCmVhbXZ0MzEwMTAYASABKAkiRwoJRUFNVjMxMDA2EhIKCmVhbXZ0MzEwMTEYASABKAkSEgoKZWFtdnQzMTAxMhgCIAEoCRISCgplYW12dDMxMDEzGAMgASgJIjMKCUVBTVYzMTAwNxISCgplYW12dDMxMDE0GAEgASgJEhIKCmVhbXZ0MzEwMTUYAiABKAkiRwoJRUFNVjMxMDA4EhIKCmVhbXZ0MzEwMTYYASABKAkSEgoKZWFtdnQzMTAxNxgCIAEoCRISCgplYW12dDMxMDE4GAMgASgJIh8KCUVBTVYzMTAwORISCgplYW12dDMxMDE5GAEgASgJIm8KCUVBTVYzMTAxMBISCgplYW12dDMxMDIwGAEgASgJEhIKCmVhbXZ0MzEwMjEYAiABKAkSEgoKZWFtdnQzMTAyMhgDIAEoCRISCgplYW12dDMxMDIzGAQgASgJEhIKCmVhbXZ0MzEwNTkYBSABKAkiWwoJRUFNVjMxMDExEhIKCmVhbXZ0MzEwMjQYASABKAkSEgoKZWFtdnQzMTAyNRgCIAEoCRISCgplYW12dDMxMDI2GAMgASgJEhIKCmVhbXZ0MzEwNjAYBCABKAkiMwoJRUFNVjMxMDEyEhIKCmVhbXZ0MzEwMjcYASABKAkSEgoKZWFtdnQzMTAyOBgCIAEoCSIfCglFQU1WMzEwMTMSEgoKZWFtdnQzMTAyORgBIAEoCSJHCglFQU1WMzEwMTQSEgoKZWFtdnQzMTAzMBgBIAEoCRISCgplYW12dDMxMDMxGAIgASgJEhIKCmVhbXZ0MzEwMzIYAyABKAkiHwoJRUFNVjMxMDE1EhIKCmVhbXZ0MzEwMzMYASABKAkikwIKCUVBTVYzMTAxNhISCgplYW12dDMxMDM0GAEgASgJEhIKCmVhbXZ0MzEwMzUYAiABKAkSEgoKZWFtdnQzMTAzNhgDIAEoCRISCgplYW12dDMxMDM3GAQgASgJEi4KCmVhbXZ0MzEwMzgYBSABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEi4KCmVhbXZ0MzEwMzkYBiABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEi4KCmVhbXZ0MzEwNDAYByABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEhIKCmVhbXZ0MzEwNDEYCCABKAkSEgoKZWFtdnQzMTA0MhgJIAEoCSIaCglFQU1WMzEwMTcSDQoFdmFsdWUYASABKAkiRwoJRUFNVjMxMDE4EhIKCmVhbXZ0MzEwNDMYASABKAkSEgoKZWFtdnQzMTA0NBgCIAEoCRISCgplYW12dDMxMDQ1GAMgASgJIlsKCUVBTVYzMTAxORISCgplYW12dDMxMDQ2GAEgASgJEhIKCmVhbXZ0MzEwNDcYAiABKAkSEgoKZWFtdnQzMTA0OBgDIAEoCRISCgplYW12dDMxMDQ5GAQgASgJIh8KCUVBTVYzMTAyMBISCgplYW12dDMxMDUwGAEgASgJIh8KCUVBTVYzMTAyMRISCgplYW12dDMxMDUxGAEgASgJIkcKCUVBTVYzMTAyMhISCgplYW12dDMxMDUyGAEgASgJEhIKCmVhbXZ0MzEwNTMYAiABKAkSEgoKZWFtdnQzMTA1NBgDIAEoCSIzCglFQU1WMzEwMjMSEgoKZWFtdnQzMTA1NRgBIAEoCRISCgplYW12dDMxMDU2GAIgASgJIjMKCUVBTVYzMTAyNBISCgplYW12dDMxMDU3GAEgASgJEhIKCmVhbXZ0MzEwNTgYAiABKAkivwEKCUVBTVYzMTAyNRISCgplYW12dDMxMDYxGAEgASgJEhIKCmVhbXZ0MzEwNjIYAiABKAkSEgoKZWFtdnQzMTA2MxgDIAEoCRISCgplYW12dDMxMDY0GAQgASgJEhIKCmVhbXZ0MzEwNjUYBSABKAkSEgoKZWFtdnQzMTA2NhgGIAEoCRISCgplYW12dDMxMDY3GAcgASgJEhIKCmVhbXZ0MzEwNjgYCCABKAkSEgoKZWFtdnQzMTA2ORgJIAEoCSKrAQoJRUFNVjMxMDI2EhIKCmVhbXZ0MzEwNzAYASABKAkSEgoKZWFtdnQzMTA3MRgCIAEoCRISCgplYW12dDMxMDcyGAMgASgJEhIKCmVhbXZ0MzEwNzMYBCABKAkSEgoKZWFtdnQzMTA3NBgFIAEoCRISCgplYW12dDMxMDc1GAYgASgJEhIKCmVhbXZ0MzEwNzYYByABKAkSEgoKZWFtdnQzMTA3NxgIIAEoCSIzCglFQU1WMzEwMjkSEgoKZWFtdnQzMTA4NxgBIAEoCRISCgplYW12dDMxMDg4GAIgASgJIpcBCglFQU1WMzEwMzASEgoKZWFtdnQzMTA4ORgBIAEoCRISCgplYW12dDMxMDkwGAIgASgJEhIKCmVhbXZ0MzEwOTEYAyABKAkSEgoKZWFtdnQzMTA5MhgEIAEoCRISCgplYW12dDMxMDkzGAUgASgJEhIKCmVhbXZ0MzEwOTQYBiABKAkSEgoKZWFtdnQzMTA5NRgHIAEoCSIzCglFQU1WMzEwMzMSEgoKZWFtdnQzMTEwMxgBIAEoCRISCgplYW12dDMxMTA0GAIgASgJIpcBCglFQU1WMzEwMzQSEgoKZWFtdnQzMTEwNRgBIAEoCRISCgplYW12dDMxMTA2GAIgASgJEhIKCmVhbXZ0MzExMDcYAyABKAkSEgoKZWFtdnQzMTEwOBgEIAEoCRISCgplYW12dDMxMTA5GAUgASgJEhIKCmVhbXZ0MzExMTAYBiABKAkSEgoKZWFtdnQzMTExMRgHIAEoCSIfCglFQU1WMzEwMzESEgoKZWFtdnQzMTA5NhgBIAEoCSKDAQoJRUFNVjMxMDMyEhIKCmVhbXZ0MzEwOTcYASABKAkSEgoKZWFtdnQzMTA5OBgCIAEoCRISCgplYW12dDMxMDk5GAMgASgJEhIKCmVhbXZ0MzExMDAYBCABKAkSEgoKZWFtdnQzMTEwMRgFIAEoCRISCgplYW12dDMxMTAyGAYgASgJQm1aa2dpdGh1Yi5jb20vNTBncmFteC9lYXBwLWdvbGFuZy1kb21haW4vY29tbXVuaXR5L2FwcHMvZ3JhbXgvZmlmdHkvemVyby9maWZ0eWdyYW14L2lkZW50aXR5L2VudGl0aWVzO2VudGl0aWVzYgZwcm90bzM", [file_google_protobuf_struct]);
+  fileDesc("CkJjb21tdW5pdHkvYXBwcy9ncmFteC9maWZ0eS96ZXJvL2ZpZnR5Z3JhbXgvaWRlbnRpdHkvZW50aXRpZXMucHJvdG8SM2NvbW11bml0eS5hcHBzLmdyYW14LmZpZnR5Lnplcm8uZmlmdHlncmFteC5pZGVudGl0eSIfCglFQU1WMzEwMDESEgoKZWFtdnQzMTAwMRgBIAEoCSJbCglFQU1WMzEwMDISEgoKZWFtdnQzMTAwMhgBIAEoCRISCgplYW12dDMxMDAzGAIgASgJEhIKCmVhbXZ0MzEwMDQYAyABKAkSEgoKZWFtdnQzMTE1MhgEIAEoCSJHCglFQU1WMzEwMDMSEgoKZWFtdnQzMTAwNRgBIAEoCRISCgplYW12dDMxMDA2GAIgASgJEhIKCmVhbXZ0MzEwMDcYAyABKAkiRwoJRUFNVjMxMDA0EhIKCmVhbXZ0MzEwMDgYASABKAkSEgoKZWFtdnQzMTAwORgCIAEoCRISCgplYW12dDMxMTUzGAMgASgJIh8KCUVBTVYzMTAwNRISCgplYW12dDMxMDEwGAEgASgJIlsKCUVBTVYzMTAwNhISCgplYW12dDMxMDExGAEgASgJEhIKCmVhbXZ0MzEwMTIYAiABKAkSEgoKZWFtdnQzMTAxMxgDIAEoCRISCgplYW12dDMxMTU0GAQgASgJIjMKCUVBTVYzMTAwNxISCgplYW12dDMxMDE0GAEgASgJEhIKCmVhbXZ0MzEwMTUYAiABKAkiWwoJRUFNVjMxMDA4EhIKCmVhbXZ0MzEwMTYYASABKAkSEgoKZWFtdnQzMTAxNxgCIAEoCRISCgplYW12dDMxMDE4GAMgASgJEhIKCmVhbXZ0MzExNTUYBCABKAkiHwoJRUFNVjMxMDA5EhIKCmVhbXZ0MzEwMTkYASABKAkibwoJRUFNVjMxMDEwEhIKCmVhbXZ0MzEwMjAYASABKAkSEgoKZWFtdnQzMTAyMRgCIAEoCRISCgplYW12dDMxMDIyGAMgASgJEhIKCmVhbXZ0MzEwMjMYBCABKAkSEgoKZWFtdnQzMTA1ORgFIAEoCSJbCglFQU1WMzEwMTESEgoKZWFtdnQzMTAyNBgBIAEoCRISCgplYW12dDMxMDI1GAIgASgJEhIKCmVhbXZ0MzEwMjYYAyABKAkSEgoKZWFtdnQzMTA2MBgEIAEoCSJHCglFQU1WMzEwMTISEgoKZWFtdnQzMTAyNxgBIAEoCRISCgplYW12dDMxMDI4GAIgASgJEhIKCmVhbXZ0MzExNTYYAyABKAkiHwoJRUFNVjMxMDEzEhIKCmVhbXZ0MzEwMjkYASABKAkiWwoJRUFNVjMxMDE0EhIKCmVhbXZ0MzEwMzAYASABKAkSEgoKZWFtdnQzMTAzMRgCIAEoCRISCgplYW12dDMxMDMyGAMgASgJEhIKCmVhbXZ0MzExNTcYBCABKAkiHwoJRUFNVjMxMDE1EhIKCmVhbXZ0MzEwMzMYASABKAkipwIKCUVBTVYzMTAxNhISCgplYW12dDMxMDM0GAEgASgJEhIKCmVhbXZ0MzEwMzUYAiABKAkSEgoKZWFtdnQzMTAzNhgDIAEoCRISCgplYW12dDMxMDM3GAQgASgJEi4KCmVhbXZ0MzEwMzgYBSABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEi4KCmVhbXZ0MzEwMzkYBiABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEi4KCmVhbXZ0MzEwNDAYByABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEhIKCmVhbXZ0MzEwNDEYCCABKAkSEgoKZWFtdnQzMTA0MhgJIAEoCRISCgplYW12dDMxMTU4GAogASgJIhoKCUVBTVYzMTAxNxINCgV2YWx1ZRgBIAEoCSJbCglFQU1WMzEwMTgSEgoKZWFtdnQzMTA0MxgBIAEoCRISCgplYW12dDMxMDQ0GAIgASgJEhIKCmVhbXZ0MzEwNDUYAyABKAkSEgoKZWFtdnQzMTE1ORgEIAEoCSJbCglFQU1WMzEwMTkSEgoKZWFtdnQzMTA0NhgBIAEoCRISCgplYW12dDMxMDQ3GAIgASgJEhIKCmVhbXZ0MzEwNDgYAyABKAkSEgoKZWFtdnQzMTA0ORgEIAEoCSIzCglFQU1WMzEwMjASEgoKZWFtdnQzMTA1MBgBIAEoCRISCgplYW12dDMxMTYwGAIgASgJIh8KCUVBTVYzMTAyMRISCgplYW12dDMxMDUxGAEgASgJIlsKCUVBTVYzMTAyMhISCgplYW12dDMxMDUyGAEgASgJEhIKCmVhbXZ0MzEwNTMYAiABKAkSEgoKZWFtdnQzMTA1NBgDIAEoCRISCgplYW12dDMxMTYxGAQgASgJIjMKCUVBTVYzMTAyMxISCgplYW12dDMxMDU1GAEgASgJEhIKCmVhbXZ0MzEwNTYYAiABKAkiRwoJRUFNVjMxMDI0EhIKCmVhbXZ0MzEwNTcYASABKAkSEgoKZWFtdnQzMTA1OBgCIAEoCRISCgplYW12dDMxMTYyGAMgASgJIr8BCglFQU1WMzEwMjUSEgoKZWFtdnQzMTA2MRgBIAEoCRISCgplYW12dDMxMDYyGAIgASgJEhIKCmVhbXZ0MzEwNjMYAyABKAkSEgoKZWFtdnQzMTA2NBgEIAEoCRISCgplYW12dDMxMDY1GAUgASgJEhIKCmVhbXZ0MzEwNjYYBiABKAkSEgoKZWFtdnQzMTA2NxgHIAEoCRISCgplYW12dDMxMDY4GAggASgJEhIKCmVhbXZ0MzEwNjkYCSABKAkiqwEKCUVBTVYzMTAyNhISCgplYW12dDMxMDcwGAEgASgJEhIKCmVhbXZ0MzEwNzEYAiABKAkSEgoKZWFtdnQzMTA3MhgDIAEoCRISCgplYW12dDMxMDczGAQgASgJEhIKCmVhbXZ0MzEwNzQYBSABKAkSEgoKZWFtdnQzMTA3NRgGIAEoCRISCgplYW12dDMxMDc2GAcgASgJEhIKCmVhbXZ0MzEwNzcYCCABKAkiMwoJRUFNVjMxMDI5EhIKCmVhbXZ0MzEwODcYASABKAkSEgoKZWFtdnQzMTA4OBgCIAEoCSKrAQoJRUFNVjMxMDMwEhIKCmVhbXZ0MzEwODkYASABKAkSEgoKZWFtdnQzMTA5MBgCIAEoCRISCgplYW12dDMxMDkxGAMgASgJEhIKCmVhbXZ0MzEwOTIYBCABKAkSEgoKZWFtdnQzMTA5MxgFIAEoCRISCgplYW12dDMxMDk0GAYgASgJEhIKCmVhbXZ0MzEwOTUYByABKAkSEgoKZWFtdnQzMTE2MxgIIAEoCSIzCglFQU1WMzEwMzMSEgoKZWFtdnQzMTEwMxgBIAEoCRISCgplYW12dDMxMTA0GAIgASgJIqsBCglFQU1WMzEwMzQSEgoKZWFtdnQzMTEwNRgBIAEoCRISCgplYW12dDMxMTA2GAIgASgJEhIKCmVhbXZ0MzExMDcYAyABKAkSEgoKZWFtdnQzMTEwOBgEIAEoCRISCgplYW12dDMxMTA5GAUgASgJEhIKCmVhbXZ0MzExMTAYBiABKAkSEgoKZWFtdnQzMTExMRgHIAEoCRISCgplYW12dDMxMTY1GAggASgJIh8KCUVBTVYzMTAzMRISCgplYW12dDMxMDk2GAEgASgJIpcBCglFQU1WMzEwMzISEgoKZWFtdnQzMTA5NxgBIAEoCRISCgplYW12dDMxMDk4GAIgASgJEhIKCmVhbXZ0MzEwOTkYAyABKAkSEgoKZWFtdnQzMTEwMBgEIAEoCRISCgplYW12dDMxMTAxGAUgASgJEhIKCmVhbXZ0MzExMDIYBiABKAkSEgoKZWFtdnQzMTE2NBgHIAEoCUJtWmtnaXRodWIuY29tLzUwZ3JhbXgvZWFwcC1nb2xhbmctZG9tYWluL2NvbW11bml0eS9hcHBzL2dyYW14L2ZpZnR5L3plcm8vZmlmdHlncmFteC9pZGVudGl0eS9lbnRpdGllcztlbnRpdGllc2IGcHJvdG8z", [file_google_protobuf_struct]);
 
 /**
  * @generated from message community.apps.gramx.fifty.zero.fiftygramx.identity.EAMV31001
@@ -49,6 +49,11 @@ export type EAMV31002 = Message<"community.apps.gramx.fifty.zero.fiftygramx.iden
    * @generated from field: string eamvt31004 = 3;
    */
   eamvt31004: string;
+
+  /**
+   * @generated from field: string eamvt31152 = 4;
+   */
+  eamvt31152: string;
 };
 
 /**
@@ -98,6 +103,11 @@ export type EAMV31004 = Message<"community.apps.gramx.fifty.zero.fiftygramx.iden
    * @generated from field: string eamvt31009 = 2;
    */
   eamvt31009: string;
+
+  /**
+   * @generated from field: string eamvt31153 = 3;
+   */
+  eamvt31153: string;
 };
 
 /**
@@ -142,6 +152,11 @@ export type EAMV31006 = Message<"community.apps.gramx.fifty.zero.fiftygramx.iden
    * @generated from field: string eamvt31013 = 3;
    */
   eamvt31013: string;
+
+  /**
+   * @generated from field: string eamvt31154 = 4;
+   */
+  eamvt31154: string;
 };
 
 /**
@@ -191,6 +206,11 @@ export type EAMV31008 = Message<"community.apps.gramx.fifty.zero.fiftygramx.iden
    * @generated from field: string eamvt31018 = 3;
    */
   eamvt31018: string;
+
+  /**
+   * @generated from field: string eamvt31155 = 4;
+   */
+  eamvt31155: string;
 };
 
 /**
@@ -299,6 +319,11 @@ export type EAMV31012 = Message<"community.apps.gramx.fifty.zero.fiftygramx.iden
    * @generated from field: string eamvt31028 = 2;
    */
   eamvt31028: string;
+
+  /**
+   * @generated from field: string eamvt31156 = 3;
+   */
+  eamvt31156: string;
 };
 
 /**
@@ -343,6 +368,11 @@ export type EAMV31014 = Message<"community.apps.gramx.fifty.zero.fiftygramx.iden
    * @generated from field: string eamvt31032 = 3;
    */
   eamvt31032: string;
+
+  /**
+   * @generated from field: string eamvt31157 = 4;
+   */
+  eamvt31157: string;
 };
 
 /**
@@ -417,6 +447,11 @@ export type EAMV31016 = Message<"community.apps.gramx.fifty.zero.fiftygramx.iden
    * @generated from field: string eamvt31042 = 9;
    */
   eamvt31042: string;
+
+  /**
+   * @generated from field: string eamvt31158 = 10;
+   */
+  eamvt31158: string;
 };
 
 /**
@@ -461,6 +496,11 @@ export type EAMV31018 = Message<"community.apps.gramx.fifty.zero.fiftygramx.iden
    * @generated from field: string eamvt31045 = 3;
    */
   eamvt31045: string;
+
+  /**
+   * @generated from field: string eamvt31159 = 4;
+   */
+  eamvt31159: string;
 };
 
 /**
@@ -510,6 +550,11 @@ export type EAMV31020 = Message<"community.apps.gramx.fifty.zero.fiftygramx.iden
    * @generated from field: string eamvt31050 = 1;
    */
   eamvt31050: string;
+
+  /**
+   * @generated from field: string eamvt31160 = 2;
+   */
+  eamvt31160: string;
 };
 
 /**
@@ -554,6 +599,11 @@ export type EAMV31022 = Message<"community.apps.gramx.fifty.zero.fiftygramx.iden
    * @generated from field: string eamvt31054 = 3;
    */
   eamvt31054: string;
+
+  /**
+   * @generated from field: string eamvt31161 = 4;
+   */
+  eamvt31161: string;
 };
 
 /**
@@ -598,6 +648,11 @@ export type EAMV31024 = Message<"community.apps.gramx.fifty.zero.fiftygramx.iden
    * @generated from field: string eamvt31058 = 2;
    */
   eamvt31058: string;
+
+  /**
+   * @generated from field: string eamvt31162 = 3;
+   */
+  eamvt31162: string;
 };
 
 /**
@@ -776,6 +831,11 @@ export type EAMV31030 = Message<"community.apps.gramx.fifty.zero.fiftygramx.iden
    * @generated from field: string eamvt31095 = 7;
    */
   eamvt31095: string;
+
+  /**
+   * @generated from field: string eamvt31163 = 8;
+   */
+  eamvt31163: string;
 };
 
 /**
@@ -845,6 +905,11 @@ export type EAMV31034 = Message<"community.apps.gramx.fifty.zero.fiftygramx.iden
    * @generated from field: string eamvt31111 = 7;
    */
   eamvt31111: string;
+
+  /**
+   * @generated from field: string eamvt31165 = 8;
+   */
+  eamvt31165: string;
 };
 
 /**
@@ -904,6 +969,11 @@ export type EAMV31032 = Message<"community.apps.gramx.fifty.zero.fiftygramx.iden
    * @generated from field: string eamvt31102 = 6;
    */
   eamvt31102: string;
+
+  /**
+   * @generated from field: string eamvt31164 = 7;
+   */
+  eamvt31164: string;
 };
 
 /**
