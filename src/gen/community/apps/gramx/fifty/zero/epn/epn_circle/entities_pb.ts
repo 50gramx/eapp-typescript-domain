@@ -12,7 +12,7 @@ import type { Message } from "@bufbuild/protobuf";
  * Describes the file community/apps/gramx/fifty/zero/epn/epn_circle/entities.proto.
  */
 export const file_community_apps_gramx_fifty_zero_epn_epn_circle_entities: GenFile = /*@__PURE__*/
-  fileDesc("Cj1jb21tdW5pdHkvYXBwcy9ncmFteC9maWZ0eS96ZXJvL2Vwbi9lcG5fY2lyY2xlL2VudGl0aWVzLnByb3RvEi5jb21tdW5pdHkuYXBwcy5ncmFteC5maWZ0eS56ZXJvLmVwbi5lcG5fY2lyY2xlIh8KCUVBTVYxNTAwMRISCgplYW12dDE1MDAxGAEgASgJIq8BCglFQU1WMTUwMDISLgoKZWFtdnQxNTAwMhgBIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSLgoKZWFtdnQxNTAwMxgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSEgoKZWFtdnQxNTAwNBgDIAEoCRIuCgplYW12dDE1MDA1GAQgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZSIfCglFQU1WMTUwMDMSEgoKZWFtdnQxNTAwNhgBIAEoCSKLBAoJRUFNVjE1MDA0EhIKCmVhbXZ0MTUwMDcYASABKAkSEgoKZWFtdnQxNTAwOBgCIAEoCRIuCgplYW12dDE1MDA5GAMgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDE1MDEwGAQgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDE1MDExGAUgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDE1MDE2GAYgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRISCgplYW12dDE1MDE3GAcgASgJEi4KCmVhbXZ0MTUwMTgYCCABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEi4KCmVhbXZ0MTUwMTkYCSABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEi4KCmVhbXZ0MTUwMjAYCiABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEhIKCmVhbXZ0MTUwMjUYCyABKAkSLgoKZWFtdnQxNTAyNhgMIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSLgoKZWFtdnQxNTAyNxgNIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUiMwoJRUFNVjE1MDA1EhIKCmVhbXZ0MTUwMTIYASABKAkSEgoKZWFtdnQxNTAxMxgCIAEoCSIzCglFQU1WMTUwMDYSEgoKZWFtdnQxNTAxNBgBIAEoCRISCgplYW12dDE1MDE1GAIgASgJIlsKCUVBTVYxNTAwNxISCgplYW12dDE1MDIxGAEgASgJEhIKCmVhbXZ0MTUwMjIYAiABKAkSEgoKZWFtdnQxNTAyMxgDIAEoCRISCgplYW12dDE1MDI0GAQgASgJIkcKCUVBTVYxNTAwOBISCgplYW12dDE1MDI4GAEgASgJEhIKCmVhbXZ0MTUwMjkYAiABKAkSEgoKZWFtdnQxNTAzMBgDIAEoCUJoWmZnaXRodWIuY29tLzUwZ3JhbXgvZWFwcC1nb2xhbmctZG9tYWluL2NvbW11bml0eS9hcHBzL2dyYW14L2ZpZnR5L3plcm8vZXBuL2Vwbl9jaXJjbGUvZW50aXRpZXM7ZW50aXRpZXNiBnByb3RvMw", [file_google_protobuf_struct]);
+  fileDesc("Cj1jb21tdW5pdHkvYXBwcy9ncmFteC9maWZ0eS96ZXJvL2Vwbi9lcG5fY2lyY2xlL2VudGl0aWVzLnByb3RvEi5jb21tdW5pdHkuYXBwcy5ncmFteC5maWZ0eS56ZXJvLmVwbi5lcG5fY2lyY2xlIh8KCUVBTVYxNTAwMRISCgplYW12dDE1MDAxGAEgASgJIq8BCglFQU1WMTUwMDISLgoKZWFtdnQxNTAwMhgBIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSLgoKZWFtdnQxNTAwMxgCIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSEgoKZWFtdnQxNTAwNBgDIAEoCRIuCgplYW12dDE1MDA1GAQgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZSIfCglFQU1WMTUwMDMSEgoKZWFtdnQxNTAwNhgBIAEoCSKLBAoJRUFNVjE1MDA0EhIKCmVhbXZ0MTUwMDcYASABKAkSEgoKZWFtdnQxNTAwOBgCIAEoCRIuCgplYW12dDE1MDA5GAMgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDE1MDEwGAQgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDE1MDExGAUgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRIuCgplYW12dDE1MDE2GAYgASgLMhouZ29vZ2xlLnByb3RvYnVmLkxpc3RWYWx1ZRISCgplYW12dDE1MDE3GAcgASgJEi4KCmVhbXZ0MTUwMTgYCCABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEi4KCmVhbXZ0MTUwMTkYCSABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEi4KCmVhbXZ0MTUwMjAYCiABKAsyGi5nb29nbGUucHJvdG9idWYuTGlzdFZhbHVlEhIKCmVhbXZ0MTUwMjUYCyABKAkSLgoKZWFtdnQxNTAyNhgMIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUSLgoKZWFtdnQxNTAyNxgNIAEoCzIaLmdvb2dsZS5wcm90b2J1Zi5MaXN0VmFsdWUiMwoJRUFNVjE1MDA1EhIKCmVhbXZ0MTUwMTIYASABKAkSEgoKZWFtdnQxNTAxMxgCIAEoCSIzCglFQU1WMTUwMDYSEgoKZWFtdnQxNTAxNBgBIAEoCRISCgplYW12dDE1MDE1GAIgASgJIlsKCUVBTVYxNTAwNxISCgplYW12dDE1MDIxGAEgASgJEhIKCmVhbXZ0MTUwMjIYAiABKAkSEgoKZWFtdnQxNTAyMxgDIAEoCRISCgplYW12dDE1MDI0GAQgASgJIkcKCUVBTVYxNTAwOBISCgplYW12dDE1MDI4GAEgASgJEhIKCmVhbXZ0MTUwMjkYAiABKAkSEgoKZWFtdnQxNTAzMBgDIAEoCSIfCglFQU1WMTUwMDkSEgoKZWFtdnQxNTAzMRgBIAEoCSJuCglFQU1WMTUwMTESTQoKZWFtdnQxNTAzNxgBIAMoCzI5LmNvbW11bml0eS5hcHBzLmdyYW14LmZpZnR5Lnplcm8uZXBuLmVwbl9jaXJjbGUuRUFNVjE1MDEwEhIKCmVhbXZ0MTUwMzgYAiABKAkibwoJRUFNVjE1MDEwEhIKCmVhbXZ0MTUwMzIYASABKAkSEgoKZWFtdnQxNTAzMxgCIAEoCRISCgplYW12dDE1MDM0GAMgASgJEhIKCmVhbXZ0MTUwMzUYBCABKAkSEgoKZWFtdnQxNTAzNhgFIAEoCEJoWmZnaXRodWIuY29tLzUwZ3JhbXgvZWFwcC1nb2xhbmctZG9tYWluL2NvbW11bml0eS9hcHBzL2dyYW14L2ZpZnR5L3plcm8vZXBuL2Vwbl9jaXJjbGUvZW50aXRpZXM7ZW50aXRpZXNiBnByb3RvMw", [file_google_protobuf_struct]);
 
 /**
  * @generated from message community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15001
@@ -259,4 +259,80 @@ export type EAMV15008 = Message<"community.apps.gramx.fifty.zero.epn.epn_circle.
  */
 export const EAMV15008Schema: GenMessage<EAMV15008> = /*@__PURE__*/
   messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_circle_entities, 7);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15009
+ */
+export type EAMV15009 = Message<"community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15009"> & {
+  /**
+   * @generated from field: string eamvt15031 = 1;
+   */
+  eamvt15031: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15009.
+ * Use `create(EAMV15009Schema)` to create a new message.
+ */
+export const EAMV15009Schema: GenMessage<EAMV15009> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_circle_entities, 8);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15011
+ */
+export type EAMV15011 = Message<"community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15011"> & {
+  /**
+   * @generated from field: repeated community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15010 eamvt15037 = 1;
+   */
+  eamvt15037: EAMV15010[];
+
+  /**
+   * @generated from field: string eamvt15038 = 2;
+   */
+  eamvt15038: string;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15011.
+ * Use `create(EAMV15011Schema)` to create a new message.
+ */
+export const EAMV15011Schema: GenMessage<EAMV15011> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_circle_entities, 9);
+
+/**
+ * @generated from message community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15010
+ */
+export type EAMV15010 = Message<"community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15010"> & {
+  /**
+   * @generated from field: string eamvt15032 = 1;
+   */
+  eamvt15032: string;
+
+  /**
+   * @generated from field: string eamvt15033 = 2;
+   */
+  eamvt15033: string;
+
+  /**
+   * @generated from field: string eamvt15034 = 3;
+   */
+  eamvt15034: string;
+
+  /**
+   * @generated from field: string eamvt15035 = 4;
+   */
+  eamvt15035: string;
+
+  /**
+   * @generated from field: bool eamvt15036 = 5;
+   */
+  eamvt15036: boolean;
+};
+
+/**
+ * Describes the message community.apps.gramx.fifty.zero.epn.epn_circle.EAMV15010.
+ * Use `create(EAMV15010Schema)` to create a new message.
+ */
+export const EAMV15010Schema: GenMessage<EAMV15010> = /*@__PURE__*/
+  messageDesc(file_community_apps_gramx_fifty_zero_epn_epn_circle_entities, 10);
 
