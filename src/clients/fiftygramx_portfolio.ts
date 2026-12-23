@@ -641,6 +641,12 @@ export function createFiftygramxPortfolioClient(transport: Transport) {
   /** EAMV27397DiscoverService.EAMC27215 (unary) */
     EAMC27215: async (request: MessageInitShape<typeof EAMV27396Schema>, opts?: CallOptions): Promise<EAMV27397> =>
       fromBinary(EAMV27397Schema, await transport.unary(ORG, APP, "EAMV27397DiscoverService/EAMC27215", toBinary(EAMV27396Schema, create(EAMV27396Schema, request)), opts)),
+  /** EAMV27397DiscoverService.EAMC27300 (unary) */
+    EAMC27300: async (request: MessageInitShape<typeof EAMV27396Schema>, opts?: CallOptions): Promise<EAMV27397> =>
+      fromBinary(EAMV27397Schema, await transport.unary(ORG, APP, "EAMV27397DiscoverService/EAMC27300", toBinary(EAMV27396Schema, create(EAMV27396Schema, request)), opts)),
+  /** EAMV27397DiscoverService.EAMC27301 (unary) */
+    EAMC27301: async (request: MessageInitShape<typeof EAMV27396Schema>, opts?: CallOptions): Promise<EAMV27397> =>
+      fromBinary(EAMV27397Schema, await transport.unary(ORG, APP, "EAMV27397DiscoverService/EAMC27301", toBinary(EAMV27396Schema, create(EAMV27396Schema, request)), opts)),
   /** EAMV27397DiscoverService.EAMC27216 (unary) */
     EAMC27216: async (request: MessageInitShape<typeof EAMV27396Schema>, opts?: CallOptions): Promise<EAMV27397> =>
       fromBinary(EAMV27397Schema, await transport.unary(ORG, APP, "EAMV27397DiscoverService/EAMC27216", toBinary(EAMV27396Schema, create(EAMV27396Schema, request)), opts)),
