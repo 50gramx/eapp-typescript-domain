@@ -108,6 +108,8 @@ export * as FiftygramxIdentityEAMV31026Service from "./gen/community/apps/gramx/
 export * as FiftygramxIdentityEAMV31030Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/identity/EAMV31030_service_pb.js";
 export * as FiftygramxIdentityEAMV31032Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/identity/EAMV31032_service_pb.js";
 export * as FiftygramxIdentityEAMV31034Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/identity/EAMV31034_service_pb.js";
+export * as FiftygramxIdentityEAMV31041Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/identity/EAMV31041_service_pb.js";
+export * as FiftygramxIdentityEAMV31043Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/identity/EAMV31043_service_pb.js";
 export * as FiftygramxIdentityEntities from "./gen/community/apps/gramx/fifty/zero/fiftygramx/identity/entities_pb.js";
 export * as FiftygramxPayEAMV64201Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/pay/EAMV64201_service_pb.js";
 export * as FiftygramxPayEAMV64202Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/pay/EAMV64202_service_pb.js";
