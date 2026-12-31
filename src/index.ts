@@ -264,6 +264,8 @@ export * as FiftygramxPortfolioEAMV28012Service from "./gen/community/apps/gramx
 export * as FiftygramxPortfolioEAMV31037Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/EAMV31037_service_pb.js";
 export * as FiftygramxPortfolioEAMV31038Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/EAMV31038_service_pb.js";
 export * as FiftygramxPortfolioEAMV31039Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/EAMV31039_service_pb.js";
+export * as FiftygramxPortfolioEAMV76311Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/EAMV76311_service_pb.js";
+export * as FiftygramxPortfolioEAMV76315Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/EAMV76315_service_pb.js";
 export * as FiftygramxPortfolioEntities from "./gen/community/apps/gramx/fifty/zero/fiftygramx/portfolio/entities_pb.js";
 export * as FiftygramxSetupEAMV67102Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/setup/EAMV67102_service_pb.js";
 export * as FiftygramxSetupEAMV67104Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/setup/EAMV67104_service_pb.js";
