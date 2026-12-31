@@ -87,6 +87,10 @@ export * as FiftygramxCalendarEAMV62012Service from "./gen/community/apps/gramx/
 export * as FiftygramxCalendarEAMV62014Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/calendar/EAMV62014_service_pb.js";
 export * as FiftygramxCalendarEAMV62016Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/calendar/EAMV62016_service_pb.js";
 export * as FiftygramxCalendarEAMV62018Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/calendar/EAMV62018_service_pb.js";
+export * as FiftygramxCalendarEAMV62020Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/calendar/EAMV62020_service_pb.js";
+export * as FiftygramxCalendarEAMV62022Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/calendar/EAMV62022_service_pb.js";
+export * as FiftygramxCalendarEAMV62024Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/calendar/EAMV62024_service_pb.js";
+export * as FiftygramxCalendarEAMV62026Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/calendar/EAMV62026_service_pb.js";
 export * as FiftygramxCalendarEntities from "./gen/community/apps/gramx/fifty/zero/fiftygramx/calendar/entities_pb.js";
 export * as FiftygramxElasticEAMV72002Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/elastic/EAMV72002_service_pb.js";
 export * as FiftygramxElasticEAMV72004Service from "./gen/community/apps/gramx/fifty/zero/fiftygramx/elastic/EAMV72004_service_pb.js";
